@@ -1,0 +1,56 @@
+[
+ {
+  "at": "2026-12-25T14:36+0900",
+  "results": {
+   "nist-ir8547-ipd": "same",
+   "nist-ir8547": "same",
+   "cryptrec-ls-0003-2022r1": "same",
+   "jp-digital-plan-2026": "same",
+   "us-eo14412": "same",
+   "sogis-acm-1.0": "same",
+   "sogis-acm-1.1": "same",
+   "sogis-acm-1.2": "same",
+   "eccg-acm-2.0": "same",
+   "eccg-acm-3.0": "same",
+   "kr-msit-2023-07-12": "unreadable",
+   "kr-nis-2026-11-16": "same",
+   "uk-ncsc-timelines": "same"
+  }
+ },
+ {
+  "at": "2026-12-25T14:35+0900",
+  "results": {
+   "nist-ir8547-ipd": "same",
+   "nist-ir8547": "same",
+   "cryptrec-ls-0003-2022r1": "same",
+   "jp-digital-plan-2026": "same",
+   "us-eo14412": "same",
+   "sogis-acm-1.0": "same",
+   "sogis-acm-1.1": "unreadable",
+   "sogis-acm-1.2": "same",
+   "eccg-acm-2.0": "same",
+   "eccg-acm-3.0": "same",
+   "kr-msit-2023-07-12": "unreadable",
+   "kr-nis-2026-11-16": "same",
+   "uk-ncsc-timelines": "same"
+  }
+ },
+ {
+  "at": "2026-12-24T08:52+0900",
+  "results": {
+   "nist-ir8547-ipd": "same",
+   "nist-ir8547": "same",
+   "cryptrec-ls-0003-2022r1": "same",
+   "jp-digital-plan-2026": "same",
+   "us-eo14412": "same",
+   "sogis-acm-1.0": "same",
+   "sogis-acm-1.1": "same",
+   "sogis-acm-1.2": "same",
+   "eccg-acm-2.0": "same",
+   "eccg-acm-3.0": "same",
+   "kr-msit-2023-07-12": "same",
+   "kr-nis-2026-11-16": "same",
+   "uk-ncsc-timelines": "same"
+  }
+ }
+]

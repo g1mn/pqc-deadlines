@@ -1,0 +1,5 @@
+.venv/
+source/*.pdf
+source/*.html
+site/name/
+.DS_Store

@@ -1,0 +1,47 @@
+{
+ "nist": {
+  "en": "National Institute of Standards and Technology",
+  "ja": "米国国立標準技術研究所(NIST)",
+  "wikidata": "Q176691"
+ },
+ "cryptrec": {
+  "en": "CRYPTREC",
+  "ja": "CRYPTREC",
+  "wikidata": "Q1024309"
+ },
+ "digital-agency": {
+  "en": "Digital Agency (Japan)",
+  "ja": "デジタル庁",
+  "wikidata": "Q107291492"
+ },
+ "us-president": {
+  "en": "President of the United States",
+  "ja": "アメリカ合衆国大統領",
+  "wikidata": null
+ },
+ "sogis": {
+  "en": "SOG-IS Crypto Working Group",
+  "ja": "SOG-IS 暗号作業部会",
+  "wikidata": null
+ },
+ "eccg": {
+  "en": "European Cybersecurity Certification Group",
+  "ja": "欧州サイバーセキュリティ認証グループ(ECCG)",
+  "wikidata": null
+ },
+ "kr-msit": {
+  "en": "Ministry of Science and ICT (Korea)",
+  "ja": "韓国 科学技術情報通信部",
+  "wikidata": null
+ },
+ "kr-nis": {
+  "en": "National Intelligence Service (Korea)",
+  "ja": "韓国 国家情報院",
+  "wikidata": "Q485566"
+ },
+ "uk-ncsc": {
+  "en": "National Cyber Security Centre (UK)",
+  "ja": "英国 国家サイバーセキュリティセンター(NCSC)",
+  "wikidata": "Q23688635"
+ }
+}

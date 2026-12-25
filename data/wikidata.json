@@ -1,0 +1,70 @@
+{
+ "at": "2026-12-24",
+ "items": [
+  {
+   "id": "http://www.wikidata.org/entity/Q131723",
+   "articles": 155,
+   "ja": "ビットコイン",
+   "en": "Bitcoin",
+   "uses": [
+    "http://www.wikidata.org/entity/Q915079"
+   ]
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q27031176",
+   "articles": 17,
+   "ja": "Signalプロトコル",
+   "en": "Signal Protocol",
+   "uses": [
+    "http://www.wikidata.org/entity/Q3512728"
+   ]
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q22079944",
+   "articles": 10,
+   "ja": "Double Ratchetアルゴリズム",
+   "en": "Double Ratchet Algorithm",
+   "uses": [
+    "http://www.wikidata.org/entity/Q623447"
+   ]
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q56055077",
+   "articles": 3,
+   "ja": "TLS 1.3",
+   "en": "Transport Layer Security, version 1.3",
+   "uses": [
+    "http://www.wikidata.org/entity/Q16966748",
+    "http://www.wikidata.org/entity/Q181551",
+    "http://www.wikidata.org/entity/Q915079"
+   ]
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q121298941",
+   "articles": 0,
+   "ja": "age",
+   "en": "age",
+   "uses": [
+    "http://www.wikidata.org/entity/Q131368678"
+   ]
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q140459847",
+   "articles": 0,
+   "ja": "Universal SSL",
+   "en": "Universal SSL",
+   "uses": [
+    "http://www.wikidata.org/entity/Q915079"
+   ]
+  },
+  {
+   "id": "http://www.wikidata.org/entity/Q141968988",
+   "articles": 0,
+   "ja": "Reality",
+   "en": "Reality",
+   "uses": [
+    "http://www.wikidata.org/entity/Q181551"
+   ]
+  }
+ ]
+}

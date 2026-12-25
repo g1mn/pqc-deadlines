@@ -1,0 +1,4 @@
+(async () => { const w = (ms) => new Promise((r) => setTimeout(r, ms)); for (let i = 0; i < 150 && document.querySelector("#sq").hidden; i++) await w(100);
+  document.querySelector('[data-eg="eg4"]').click(); await w(300); for (let i = 0; i < 300 && !document.querySelector("#res table") && !/答えが返りません/.test(document.querySelector("#res").textContent); i++) await w(100);
+  const t = document.querySelector("#res").innerText, n = document.querySelectorAll("#res tr").length - 1; document.querySelector("#res").scrollIntoView();
+  return n > 5 && /Signal/.test(t) && /ビットコイン[^\n]*ECDSA[^\n]*2035/.test(t) && !/ビットコイン[^\n]*EU/.test(t) && !/Double Ratchet/.test(t) && !/product|method/.test(t) && !/Ed25519/.test(t) && !/Signal[^\n]*(ECDSA|RSA)/.test(t) ? "合格 " + n + "行" : { 失敗: t.slice(0, 600) }; })()

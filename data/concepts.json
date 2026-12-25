@@ -1,0 +1,233 @@
+{
+ "action": {
+  "inventory": [
+   "Find and list",
+   "棚卸し"
+  ],
+  "plan": [
+   "Make a plan",
+   "計画策定"
+  ],
+  "start": [
+   "Start migrating",
+   "移行開始"
+  ],
+  "prefer": [
+   "Prefer the new",
+   "新方式を優先"
+  ],
+  "support": [
+   "Support the new",
+   "新方式に対応"
+  ],
+  "exclusive": [
+   "Use only the new",
+   "新方式のみ"
+  ],
+  "deprecate": [
+   "Deprecated",
+   "非推奨"
+  ],
+  "disallow": [
+   "Not allowed",
+   "利用不可"
+  ],
+  "complete": [
+   "Finish migrating",
+   "移行を終える"
+  ],
+  "review": [
+   "Review",
+   "見直し"
+  ],
+  "recommend": ["Recommended", "推奨"], "allow": [
+   "Allowed",
+   "利用可"
+  ],
+  "allow-limited": [
+   "Allowed with conditions",
+   "条件つきで可"
+  ]
+ },
+ "boundary": {
+  "by": [
+   "Done by this time",
+   "この時まで"
+  ],
+  "after": [
+   "Applies after this time",
+   "この時より後"
+  ],
+  "from": [
+   "Applies from this time",
+   "この時から"
+  ],
+  "until": [
+   "Allowed until this time",
+   "この時まで許容"
+  ],
+  "target": [
+   "Target time",
+   "目標時期"
+  ],
+  "at-least": [
+   "at least until",
+   "少なくともこの年まで"
+  ]
+ },
+ "force": {
+  "mandatory": [
+   "Mandatory for the audience",
+   "義務"
+  ],
+  "recommendation": [
+   "Recommendation",
+   "推奨"
+  ],
+  "plan": [
+   "Plan or roadmap",
+   "計画"
+  ],
+  "standard": [
+   "Requirement in a government standard",
+   "政府向け基準の要件"
+  ],
+  "certification": [
+   "Accepted in certification",
+   "認証で認められる方式"
+  ]
+ },
+ "usage": {
+  "all": [
+   "All public-key uses",
+   "公開鍵暗号全般"
+  ],
+  "key-establishment": [
+   "Key establishment",
+   "鍵共有"
+  ],
+  "signature": [
+   "Digital signature",
+   "署名"
+  ],
+  "software-signing": [
+   "Software and firmware signing",
+   "ソフトウェア署名"
+  ]
+ },
+ "audience": {
+  "government": [
+   "Government bodies",
+   "政府機関"
+  ],
+  "national-security": [
+   "National security systems",
+   "国家安全保障システム"
+  ],
+  "high-risk": [
+   "High-risk use cases",
+   "高リスク用途"
+  ],
+  "medium-risk": [
+   "Medium-risk use cases",
+   "中リスク用途"
+  ],
+  "large-organisations": [
+   "Large organisations and critical infrastructure",
+   "大規模組織・重要インフラ"
+  ],
+  "standards-users": [
+   "Users of the issuer's standards",
+   "標準の利用者"
+  ],
+  "high-value": [
+   "US federal agencies: high value assets and high impact systems",
+   "米国連邦機関の高価値資産・高影響度システム"
+  ],
+  "eu-certification": [
+   "EU cybersecurity certification: developers and evaluators",
+   "EUのサイバーセキュリティ認証(開発者と評価者)"
+  ],
+  "kr-critical": [
+   "Korea: critical systems such as state secrets and infrastructure",
+   "韓国の国家機密・基盤施設などの重要システム"
+  ],
+  "kr-national": [
+   "Korea: the national cryptographic system",
+   "韓国の国の暗号体系"
+  ],
+  "uk-large": [
+   "UK: large organisations, critical national infrastructure and organisations with bespoke IT",
+   "英国の大規模組織・重要インフラ・独自ITを持つ組織"
+  ]
+ },
+ "algorithm": {
+  "rsa": [
+   "RSA",
+   "RSA",
+   "Q181551"
+  ],
+  "ecdsa": [
+   "ECDSA",
+   "ECDSA",
+   "Q915079"
+  ],
+  "eddsa": [
+   "EdDSA",
+   "EdDSA",
+   "Q16966748"
+  ],
+  "ecdh": [
+   "Elliptic-curve Diffie-Hellman",
+   "楕円曲線DH",
+   "Q3512728"
+  ],
+  "dh": [
+   "Finite-field Diffie-Hellman",
+   "有限体DH",
+   "Q623447"
+  ],
+  "ml-kem": [
+   "ML-KEM",
+   "ML-KEM",
+   "Q131368678"
+  ],
+  "ml-dsa": [
+   "ML-DSA",
+   "ML-DSA",
+   "Q131368874"
+  ],
+  "slh-dsa": [
+   "SLH-DSA",
+   "SLH-DSA",
+   "Q131368918"
+  ],
+  "dsa": [
+   "DSA",
+   "DSA",
+   "Q1224829"
+  ]
+ },
+ "changeKind": {
+  "moved": [
+   "Date moved",
+   "時期の変更"
+  ],
+  "widened": [
+   "Covers more than before",
+   "対象の拡大"
+  ],
+  "narrowed": [
+   "Covers less than before",
+   "対象の縮小"
+  ],
+  "added": [
+   "New deadline",
+   "期限の新設"
+  ],
+  "dropped": [
+   "Deadline removed",
+   "期限の削除"
+  ]
+ }
+}

@@ -1,0 +1,1171 @@
+[
+ {
+  "name": "ECDHE-ECDSA-AES256-GCM-SHA384",
+  "registered": "tls-cipher-suites/TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384",
+  "en": "both carry the number 0xC0,0x2C",
+  "ja": "どちらにも番号 0xC0,0x2C が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-RSA-AES256-GCM-SHA384",
+  "registered": "tls-cipher-suites/TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384",
+  "en": "both carry the number 0xC0,0x30",
+  "ja": "どちらにも番号 0xC0,0x30 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-DSS-AES256-GCM-SHA384",
+  "registered": "tls-cipher-suites/TLS_DHE_DSS_WITH_AES_256_GCM_SHA384",
+  "en": "both carry the number 0x00,0xA3",
+  "ja": "どちらにも番号 0x00,0xA3 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-RSA-AES256-GCM-SHA384",
+  "registered": "tls-cipher-suites/TLS_DHE_RSA_WITH_AES_256_GCM_SHA384",
+  "en": "both carry the number 0x00,0x9F",
+  "ja": "どちらにも番号 0x00,0x9F が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-ECDSA-CHACHA20-POLY1305",
+  "registered": "tls-cipher-suites/TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256",
+  "en": "both carry the number 0xCC,0xA9",
+  "ja": "どちらにも番号 0xCC,0xA9 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-RSA-CHACHA20-POLY1305",
+  "registered": "tls-cipher-suites/TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256",
+  "en": "both carry the number 0xCC,0xA8",
+  "ja": "どちらにも番号 0xCC,0xA8 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-RSA-CHACHA20-POLY1305",
+  "registered": "tls-cipher-suites/TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256",
+  "en": "both carry the number 0xCC,0xAA",
+  "ja": "どちらにも番号 0xCC,0xAA が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-ECDSA-AES256-CCM",
+  "registered": "tls-cipher-suites/TLS_ECDHE_ECDSA_WITH_AES_256_CCM",
+  "en": "both carry the number 0xC0,0xAD",
+  "ja": "どちらにも番号 0xC0,0xAD が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-RSA-AES256-CCM",
+  "registered": "tls-cipher-suites/TLS_DHE_RSA_WITH_AES_256_CCM",
+  "en": "both carry the number 0xC0,0x9F",
+  "ja": "どちらにも番号 0xC0,0x9F が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-ECDSA-ARIA256-GCM-SHA384",
+  "registered": "tls-cipher-suites/TLS_ECDHE_ECDSA_WITH_ARIA_256_GCM_SHA384",
+  "en": "both carry the number 0xC0,0x5D",
+  "ja": "どちらにも番号 0xC0,0x5D が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-ARIA256-GCM-SHA384",
+  "registered": "tls-cipher-suites/TLS_ECDHE_RSA_WITH_ARIA_256_GCM_SHA384",
+  "en": "both carry the number 0xC0,0x61",
+  "ja": "どちらにも番号 0xC0,0x61 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-DSS-ARIA256-GCM-SHA384",
+  "registered": "tls-cipher-suites/TLS_DHE_DSS_WITH_ARIA_256_GCM_SHA384",
+  "en": "both carry the number 0xC0,0x57",
+  "ja": "どちらにも番号 0xC0,0x57 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-RSA-ARIA256-GCM-SHA384",
+  "registered": "tls-cipher-suites/TLS_DHE_RSA_WITH_ARIA_256_GCM_SHA384",
+  "en": "both carry the number 0xC0,0x53",
+  "ja": "どちらにも番号 0xC0,0x53 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ADH-AES256-GCM-SHA384",
+  "registered": "tls-cipher-suites/TLS_DH_anon_WITH_AES_256_GCM_SHA384",
+  "en": "both carry the number 0x00,0xA7",
+  "ja": "どちらにも番号 0x00,0xA7 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-ECDSA-AES128-GCM-SHA256",
+  "registered": "tls-cipher-suites/TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256",
+  "en": "both carry the number 0xC0,0x2B",
+  "ja": "どちらにも番号 0xC0,0x2B が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-RSA-AES128-GCM-SHA256",
+  "registered": "tls-cipher-suites/TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+  "en": "both carry the number 0xC0,0x2F",
+  "ja": "どちらにも番号 0xC0,0x2F が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-DSS-AES128-GCM-SHA256",
+  "registered": "tls-cipher-suites/TLS_DHE_DSS_WITH_AES_128_GCM_SHA256",
+  "en": "both carry the number 0x00,0xA2",
+  "ja": "どちらにも番号 0x00,0xA2 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-RSA-AES128-GCM-SHA256",
+  "registered": "tls-cipher-suites/TLS_DHE_RSA_WITH_AES_128_GCM_SHA256",
+  "en": "both carry the number 0x00,0x9E",
+  "ja": "どちらにも番号 0x00,0x9E が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-ECDSA-AES128-CCM",
+  "registered": "tls-cipher-suites/TLS_ECDHE_ECDSA_WITH_AES_128_CCM",
+  "en": "both carry the number 0xC0,0xAC",
+  "ja": "どちらにも番号 0xC0,0xAC が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-RSA-AES128-CCM",
+  "registered": "tls-cipher-suites/TLS_DHE_RSA_WITH_AES_128_CCM",
+  "en": "both carry the number 0xC0,0x9E",
+  "ja": "どちらにも番号 0xC0,0x9E が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-ECDSA-ARIA128-GCM-SHA256",
+  "registered": "tls-cipher-suites/TLS_ECDHE_ECDSA_WITH_ARIA_128_GCM_SHA256",
+  "en": "both carry the number 0xC0,0x5C",
+  "ja": "どちらにも番号 0xC0,0x5C が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-ARIA128-GCM-SHA256",
+  "registered": "tls-cipher-suites/TLS_ECDHE_RSA_WITH_ARIA_128_GCM_SHA256",
+  "en": "both carry the number 0xC0,0x60",
+  "ja": "どちらにも番号 0xC0,0x60 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-DSS-ARIA128-GCM-SHA256",
+  "registered": "tls-cipher-suites/TLS_DHE_DSS_WITH_ARIA_128_GCM_SHA256",
+  "en": "both carry the number 0xC0,0x56",
+  "ja": "どちらにも番号 0xC0,0x56 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-RSA-ARIA128-GCM-SHA256",
+  "registered": "tls-cipher-suites/TLS_DHE_RSA_WITH_ARIA_128_GCM_SHA256",
+  "en": "both carry the number 0xC0,0x52",
+  "ja": "どちらにも番号 0xC0,0x52 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ADH-AES128-GCM-SHA256",
+  "registered": "tls-cipher-suites/TLS_DH_anon_WITH_AES_128_GCM_SHA256",
+  "en": "both carry the number 0x00,0xA6",
+  "ja": "どちらにも番号 0x00,0xA6 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-ECDSA-AES256-CCM8",
+  "registered": "tls-cipher-suites/TLS_ECDHE_ECDSA_WITH_AES_256_CCM_8",
+  "en": "both carry the number 0xC0,0xAF",
+  "ja": "どちらにも番号 0xC0,0xAF が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-ECDSA-AES128-CCM8",
+  "registered": "tls-cipher-suites/TLS_ECDHE_ECDSA_WITH_AES_128_CCM_8",
+  "en": "both carry the number 0xC0,0xAE",
+  "ja": "どちらにも番号 0xC0,0xAE が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-RSA-AES256-CCM8",
+  "registered": "tls-cipher-suites/TLS_DHE_RSA_WITH_AES_256_CCM_8",
+  "en": "both carry the number 0xC0,0xA3",
+  "ja": "どちらにも番号 0xC0,0xA3 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-RSA-AES128-CCM8",
+  "registered": "tls-cipher-suites/TLS_DHE_RSA_WITH_AES_128_CCM_8",
+  "en": "both carry the number 0xC0,0xA2",
+  "ja": "どちらにも番号 0xC0,0xA2 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-ECDSA-AES256-SHA384",
+  "registered": "tls-cipher-suites/TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384",
+  "en": "both carry the number 0xC0,0x24",
+  "ja": "どちらにも番号 0xC0,0x24 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-RSA-AES256-SHA384",
+  "registered": "tls-cipher-suites/TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384",
+  "en": "both carry the number 0xC0,0x28",
+  "ja": "どちらにも番号 0xC0,0x28 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-RSA-AES256-SHA256",
+  "registered": "tls-cipher-suites/TLS_DHE_RSA_WITH_AES_256_CBC_SHA256",
+  "en": "both carry the number 0x00,0x6B",
+  "ja": "どちらにも番号 0x00,0x6B が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-DSS-AES256-SHA256",
+  "registered": "tls-cipher-suites/TLS_DHE_DSS_WITH_AES_256_CBC_SHA256",
+  "en": "both carry the number 0x00,0x6A",
+  "ja": "どちらにも番号 0x00,0x6A が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-ECDSA-CAMELLIA256-SHA384",
+  "registered": "tls-cipher-suites/TLS_ECDHE_ECDSA_WITH_CAMELLIA_256_CBC_SHA384",
+  "en": "both carry the number 0xC0,0x73",
+  "ja": "どちらにも番号 0xC0,0x73 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-RSA-CAMELLIA256-SHA384",
+  "registered": "tls-cipher-suites/TLS_ECDHE_RSA_WITH_CAMELLIA_256_CBC_SHA384",
+  "en": "both carry the number 0xC0,0x77",
+  "ja": "どちらにも番号 0xC0,0x77 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-RSA-CAMELLIA256-SHA256",
+  "registered": "tls-cipher-suites/TLS_DHE_RSA_WITH_CAMELLIA_256_CBC_SHA256",
+  "en": "both carry the number 0x00,0xC4",
+  "ja": "どちらにも番号 0x00,0xC4 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-DSS-CAMELLIA256-SHA256",
+  "registered": "tls-cipher-suites/TLS_DHE_DSS_WITH_CAMELLIA_256_CBC_SHA256",
+  "en": "both carry the number 0x00,0xC3",
+  "ja": "どちらにも番号 0x00,0xC3 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ADH-AES256-SHA256",
+  "registered": "tls-cipher-suites/TLS_DH_anon_WITH_AES_256_CBC_SHA256",
+  "en": "both carry the number 0x00,0x6D",
+  "ja": "どちらにも番号 0x00,0x6D が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ADH-CAMELLIA256-SHA256",
+  "registered": "tls-cipher-suites/TLS_DH_anon_WITH_CAMELLIA_256_CBC_SHA256",
+  "en": "both carry the number 0x00,0xC5",
+  "ja": "どちらにも番号 0x00,0xC5 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-ECDSA-AES128-SHA256",
+  "registered": "tls-cipher-suites/TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256",
+  "en": "both carry the number 0xC0,0x23",
+  "ja": "どちらにも番号 0xC0,0x23 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-RSA-AES128-SHA256",
+  "registered": "tls-cipher-suites/TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256",
+  "en": "both carry the number 0xC0,0x27",
+  "ja": "どちらにも番号 0xC0,0x27 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-RSA-AES128-SHA256",
+  "registered": "tls-cipher-suites/TLS_DHE_RSA_WITH_AES_128_CBC_SHA256",
+  "en": "both carry the number 0x00,0x67",
+  "ja": "どちらにも番号 0x00,0x67 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-DSS-AES128-SHA256",
+  "registered": "tls-cipher-suites/TLS_DHE_DSS_WITH_AES_128_CBC_SHA256",
+  "en": "both carry the number 0x00,0x40",
+  "ja": "どちらにも番号 0x00,0x40 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-ECDSA-CAMELLIA128-SHA256",
+  "registered": "tls-cipher-suites/TLS_ECDHE_ECDSA_WITH_CAMELLIA_128_CBC_SHA256",
+  "en": "both carry the number 0xC0,0x72",
+  "ja": "どちらにも番号 0xC0,0x72 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-RSA-CAMELLIA128-SHA256",
+  "registered": "tls-cipher-suites/TLS_ECDHE_RSA_WITH_CAMELLIA_128_CBC_SHA256",
+  "en": "both carry the number 0xC0,0x76",
+  "ja": "どちらにも番号 0xC0,0x76 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-RSA-CAMELLIA128-SHA256",
+  "registered": "tls-cipher-suites/TLS_DHE_RSA_WITH_CAMELLIA_128_CBC_SHA256",
+  "en": "both carry the number 0x00,0xBE",
+  "ja": "どちらにも番号 0x00,0xBE が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-DSS-CAMELLIA128-SHA256",
+  "registered": "tls-cipher-suites/TLS_DHE_DSS_WITH_CAMELLIA_128_CBC_SHA256",
+  "en": "both carry the number 0x00,0xBD",
+  "ja": "どちらにも番号 0x00,0xBD が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ADH-AES128-SHA256",
+  "registered": "tls-cipher-suites/TLS_DH_anon_WITH_AES_128_CBC_SHA256",
+  "en": "both carry the number 0x00,0x6C",
+  "ja": "どちらにも番号 0x00,0x6C が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ADH-CAMELLIA128-SHA256",
+  "registered": "tls-cipher-suites/TLS_DH_anon_WITH_CAMELLIA_128_CBC_SHA256",
+  "en": "both carry the number 0x00,0xBF",
+  "ja": "どちらにも番号 0x00,0xBF が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-ECDSA-AES256-SHA",
+  "registered": "tls-cipher-suites/TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA",
+  "en": "both carry the number 0xC0,0x0A",
+  "ja": "どちらにも番号 0xC0,0x0A が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-RSA-AES256-SHA",
+  "registered": "tls-cipher-suites/TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA",
+  "en": "both carry the number 0xC0,0x14",
+  "ja": "どちらにも番号 0xC0,0x14 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-RSA-AES256-SHA",
+  "registered": "tls-cipher-suites/TLS_DHE_RSA_WITH_AES_256_CBC_SHA",
+  "en": "both carry the number 0x00,0x39",
+  "ja": "どちらにも番号 0x00,0x39 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-DSS-AES256-SHA",
+  "registered": "tls-cipher-suites/TLS_DHE_DSS_WITH_AES_256_CBC_SHA",
+  "en": "both carry the number 0x00,0x38",
+  "ja": "どちらにも番号 0x00,0x38 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-RSA-CAMELLIA256-SHA",
+  "registered": "tls-cipher-suites/TLS_DHE_RSA_WITH_CAMELLIA_256_CBC_SHA",
+  "en": "both carry the number 0x00,0x88",
+  "ja": "どちらにも番号 0x00,0x88 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-DSS-CAMELLIA256-SHA",
+  "registered": "tls-cipher-suites/TLS_DHE_DSS_WITH_CAMELLIA_256_CBC_SHA",
+  "en": "both carry the number 0x00,0x87",
+  "ja": "どちらにも番号 0x00,0x87 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "AECDH-AES256-SHA",
+  "registered": "tls-cipher-suites/TLS_ECDH_anon_WITH_AES_256_CBC_SHA",
+  "en": "both carry the number 0xC0,0x19",
+  "ja": "どちらにも番号 0xC0,0x19 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ADH-AES256-SHA",
+  "registered": "tls-cipher-suites/TLS_DH_anon_WITH_AES_256_CBC_SHA",
+  "en": "both carry the number 0x00,0x3A",
+  "ja": "どちらにも番号 0x00,0x3A が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ADH-CAMELLIA256-SHA",
+  "registered": "tls-cipher-suites/TLS_DH_anon_WITH_CAMELLIA_256_CBC_SHA",
+  "en": "both carry the number 0x00,0x89",
+  "ja": "どちらにも番号 0x00,0x89 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-ECDSA-AES128-SHA",
+  "registered": "tls-cipher-suites/TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA",
+  "en": "both carry the number 0xC0,0x09",
+  "ja": "どちらにも番号 0xC0,0x09 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-RSA-AES128-SHA",
+  "registered": "tls-cipher-suites/TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA",
+  "en": "both carry the number 0xC0,0x13",
+  "ja": "どちらにも番号 0xC0,0x13 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-RSA-AES128-SHA",
+  "registered": "tls-cipher-suites/TLS_DHE_RSA_WITH_AES_128_CBC_SHA",
+  "en": "both carry the number 0x00,0x33",
+  "ja": "どちらにも番号 0x00,0x33 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-DSS-AES128-SHA",
+  "registered": "tls-cipher-suites/TLS_DHE_DSS_WITH_AES_128_CBC_SHA",
+  "en": "both carry the number 0x00,0x32",
+  "ja": "どちらにも番号 0x00,0x32 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-RSA-CAMELLIA128-SHA",
+  "registered": "tls-cipher-suites/TLS_DHE_RSA_WITH_CAMELLIA_128_CBC_SHA",
+  "en": "both carry the number 0x00,0x45",
+  "ja": "どちらにも番号 0x00,0x45 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-DSS-CAMELLIA128-SHA",
+  "registered": "tls-cipher-suites/TLS_DHE_DSS_WITH_CAMELLIA_128_CBC_SHA",
+  "en": "both carry the number 0x00,0x44",
+  "ja": "どちらにも番号 0x00,0x44 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "AECDH-AES128-SHA",
+  "registered": "tls-cipher-suites/TLS_ECDH_anon_WITH_AES_128_CBC_SHA",
+  "en": "both carry the number 0xC0,0x18",
+  "ja": "どちらにも番号 0xC0,0x18 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ADH-AES128-SHA",
+  "registered": "tls-cipher-suites/TLS_DH_anon_WITH_AES_128_CBC_SHA",
+  "en": "both carry the number 0x00,0x34",
+  "ja": "どちらにも番号 0x00,0x34 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ADH-CAMELLIA128-SHA",
+  "registered": "tls-cipher-suites/TLS_DH_anon_WITH_CAMELLIA_128_CBC_SHA",
+  "en": "both carry the number 0x00,0x46",
+  "ja": "どちらにも番号 0x00,0x46 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "RSA-PSK-AES256-GCM-SHA384",
+  "registered": "tls-cipher-suites/TLS_RSA_PSK_WITH_AES_256_GCM_SHA384",
+  "en": "both carry the number 0x00,0xAD",
+  "ja": "どちらにも番号 0x00,0xAD が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-PSK-AES256-GCM-SHA384",
+  "registered": "tls-cipher-suites/TLS_DHE_PSK_WITH_AES_256_GCM_SHA384",
+  "en": "both carry the number 0x00,0xAB",
+  "ja": "どちらにも番号 0x00,0xAB が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "RSA-PSK-CHACHA20-POLY1305",
+  "registered": "tls-cipher-suites/TLS_RSA_PSK_WITH_CHACHA20_POLY1305_SHA256",
+  "en": "both carry the number 0xCC,0xAE",
+  "ja": "どちらにも番号 0xCC,0xAE が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-PSK-CHACHA20-POLY1305",
+  "registered": "tls-cipher-suites/TLS_DHE_PSK_WITH_CHACHA20_POLY1305_SHA256",
+  "en": "both carry the number 0xCC,0xAD",
+  "ja": "どちらにも番号 0xCC,0xAD が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-PSK-CHACHA20-POLY1305",
+  "registered": "tls-cipher-suites/TLS_ECDHE_PSK_WITH_CHACHA20_POLY1305_SHA256",
+  "en": "both carry the number 0xCC,0xAC",
+  "ja": "どちらにも番号 0xCC,0xAC が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-PSK-AES256-CCM",
+  "registered": "tls-cipher-suites/TLS_DHE_PSK_WITH_AES_256_CCM",
+  "en": "both carry the number 0xC0,0xA7",
+  "ja": "どちらにも番号 0xC0,0xA7 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "RSA-PSK-ARIA256-GCM-SHA384",
+  "registered": "tls-cipher-suites/TLS_RSA_PSK_WITH_ARIA_256_GCM_SHA384",
+  "en": "both carry the number 0xC0,0x6F",
+  "ja": "どちらにも番号 0xC0,0x6F が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-PSK-ARIA256-GCM-SHA384",
+  "registered": "tls-cipher-suites/TLS_DHE_PSK_WITH_ARIA_256_GCM_SHA384",
+  "en": "both carry the number 0xC0,0x6D",
+  "ja": "どちらにも番号 0xC0,0x6D が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "AES256-GCM-SHA384",
+  "registered": "tls-cipher-suites/TLS_RSA_WITH_AES_256_GCM_SHA384",
+  "en": "both carry the number 0x00,0x9D",
+  "ja": "どちらにも番号 0x00,0x9D が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "AES256-CCM",
+  "registered": "tls-cipher-suites/TLS_RSA_WITH_AES_256_CCM",
+  "en": "both carry the number 0xC0,0x9D",
+  "ja": "どちらにも番号 0xC0,0x9D が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ARIA256-GCM-SHA384",
+  "registered": "tls-cipher-suites/TLS_RSA_WITH_ARIA_256_GCM_SHA384",
+  "en": "both carry the number 0xC0,0x51",
+  "ja": "どちらにも番号 0xC0,0x51 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "PSK-AES256-GCM-SHA384",
+  "registered": "tls-cipher-suites/TLS_PSK_WITH_AES_256_GCM_SHA384",
+  "en": "both carry the number 0x00,0xA9",
+  "ja": "どちらにも番号 0x00,0xA9 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "PSK-CHACHA20-POLY1305",
+  "registered": "tls-cipher-suites/TLS_PSK_WITH_CHACHA20_POLY1305_SHA256",
+  "en": "both carry the number 0xCC,0xAB",
+  "ja": "どちらにも番号 0xCC,0xAB が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "PSK-AES256-CCM",
+  "registered": "tls-cipher-suites/TLS_PSK_WITH_AES_256_CCM",
+  "en": "both carry the number 0xC0,0xA5",
+  "ja": "どちらにも番号 0xC0,0xA5 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "PSK-ARIA256-GCM-SHA384",
+  "registered": "tls-cipher-suites/TLS_PSK_WITH_ARIA_256_GCM_SHA384",
+  "en": "both carry the number 0xC0,0x6B",
+  "ja": "どちらにも番号 0xC0,0x6B が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "RSA-PSK-AES128-GCM-SHA256",
+  "registered": "tls-cipher-suites/TLS_RSA_PSK_WITH_AES_128_GCM_SHA256",
+  "en": "both carry the number 0x00,0xAC",
+  "ja": "どちらにも番号 0x00,0xAC が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-PSK-AES128-GCM-SHA256",
+  "registered": "tls-cipher-suites/TLS_DHE_PSK_WITH_AES_128_GCM_SHA256",
+  "en": "both carry the number 0x00,0xAA",
+  "ja": "どちらにも番号 0x00,0xAA が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-PSK-AES128-CCM",
+  "registered": "tls-cipher-suites/TLS_DHE_PSK_WITH_AES_128_CCM",
+  "en": "both carry the number 0xC0,0xA6",
+  "ja": "どちらにも番号 0xC0,0xA6 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "RSA-PSK-ARIA128-GCM-SHA256",
+  "registered": "tls-cipher-suites/TLS_RSA_PSK_WITH_ARIA_128_GCM_SHA256",
+  "en": "both carry the number 0xC0,0x6E",
+  "ja": "どちらにも番号 0xC0,0x6E が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-PSK-ARIA128-GCM-SHA256",
+  "registered": "tls-cipher-suites/TLS_DHE_PSK_WITH_ARIA_128_GCM_SHA256",
+  "en": "both carry the number 0xC0,0x6C",
+  "ja": "どちらにも番号 0xC0,0x6C が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "AES128-GCM-SHA256",
+  "registered": "tls-cipher-suites/TLS_RSA_WITH_AES_128_GCM_SHA256",
+  "en": "both carry the number 0x00,0x9C",
+  "ja": "どちらにも番号 0x00,0x9C が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "AES128-CCM",
+  "registered": "tls-cipher-suites/TLS_RSA_WITH_AES_128_CCM",
+  "en": "both carry the number 0xC0,0x9C",
+  "ja": "どちらにも番号 0xC0,0x9C が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ARIA128-GCM-SHA256",
+  "registered": "tls-cipher-suites/TLS_RSA_WITH_ARIA_128_GCM_SHA256",
+  "en": "both carry the number 0xC0,0x50",
+  "ja": "どちらにも番号 0xC0,0x50 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "PSK-AES128-GCM-SHA256",
+  "registered": "tls-cipher-suites/TLS_PSK_WITH_AES_128_GCM_SHA256",
+  "en": "both carry the number 0x00,0xA8",
+  "ja": "どちらにも番号 0x00,0xA8 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "PSK-AES128-CCM",
+  "registered": "tls-cipher-suites/TLS_PSK_WITH_AES_128_CCM",
+  "en": "both carry the number 0xC0,0xA4",
+  "ja": "どちらにも番号 0xC0,0xA4 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "PSK-ARIA128-GCM-SHA256",
+  "registered": "tls-cipher-suites/TLS_PSK_WITH_ARIA_128_GCM_SHA256",
+  "en": "both carry the number 0xC0,0x6A",
+  "ja": "どちらにも番号 0xC0,0x6A が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-PSK-AES256-CCM8",
+  "registered": "tls-cipher-suites/TLS_PSK_DHE_WITH_AES_256_CCM_8",
+  "en": "both carry the number 0xC0,0xAB",
+  "ja": "どちらにも番号 0xC0,0xAB が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-PSK-AES128-CCM8",
+  "registered": "tls-cipher-suites/TLS_PSK_DHE_WITH_AES_128_CCM_8",
+  "en": "both carry the number 0xC0,0xAA",
+  "ja": "どちらにも番号 0xC0,0xAA が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "AES256-CCM8",
+  "registered": "tls-cipher-suites/TLS_RSA_WITH_AES_256_CCM_8",
+  "en": "both carry the number 0xC0,0xA1",
+  "ja": "どちらにも番号 0xC0,0xA1 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "AES128-CCM8",
+  "registered": "tls-cipher-suites/TLS_RSA_WITH_AES_128_CCM_8",
+  "en": "both carry the number 0xC0,0xA0",
+  "ja": "どちらにも番号 0xC0,0xA0 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "PSK-AES256-CCM8",
+  "registered": "tls-cipher-suites/TLS_PSK_WITH_AES_256_CCM_8",
+  "en": "both carry the number 0xC0,0xA9",
+  "ja": "どちらにも番号 0xC0,0xA9 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "PSK-AES128-CCM8",
+  "registered": "tls-cipher-suites/TLS_PSK_WITH_AES_128_CCM_8",
+  "en": "both carry the number 0xC0,0xA8",
+  "ja": "どちらにも番号 0xC0,0xA8 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "AES256-SHA256",
+  "registered": "tls-cipher-suites/TLS_RSA_WITH_AES_256_CBC_SHA256",
+  "en": "both carry the number 0x00,0x3D",
+  "ja": "どちらにも番号 0x00,0x3D が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "CAMELLIA256-SHA256",
+  "registered": "tls-cipher-suites/TLS_RSA_WITH_CAMELLIA_256_CBC_SHA256",
+  "en": "both carry the number 0x00,0xC0",
+  "ja": "どちらにも番号 0x00,0xC0 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "AES128-SHA256",
+  "registered": "tls-cipher-suites/TLS_RSA_WITH_AES_128_CBC_SHA256",
+  "en": "both carry the number 0x00,0x3C",
+  "ja": "どちらにも番号 0x00,0x3C が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "CAMELLIA128-SHA256",
+  "registered": "tls-cipher-suites/TLS_RSA_WITH_CAMELLIA_128_CBC_SHA256",
+  "en": "both carry the number 0x00,0xBA",
+  "ja": "どちらにも番号 0x00,0xBA が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-PSK-AES256-CBC-SHA384",
+  "registered": "tls-cipher-suites/TLS_ECDHE_PSK_WITH_AES_256_CBC_SHA384",
+  "en": "both carry the number 0xC0,0x38",
+  "ja": "どちらにも番号 0xC0,0x38 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-PSK-AES256-CBC-SHA",
+  "registered": "tls-cipher-suites/TLS_ECDHE_PSK_WITH_AES_256_CBC_SHA",
+  "en": "both carry the number 0xC0,0x36",
+  "ja": "どちらにも番号 0xC0,0x36 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "SRP-DSS-AES-256-CBC-SHA",
+  "registered": "tls-cipher-suites/TLS_SRP_SHA_DSS_WITH_AES_256_CBC_SHA",
+  "en": "both carry the number 0xC0,0x22",
+  "ja": "どちらにも番号 0xC0,0x22 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "SRP-RSA-AES-256-CBC-SHA",
+  "registered": "tls-cipher-suites/TLS_SRP_SHA_RSA_WITH_AES_256_CBC_SHA",
+  "en": "both carry the number 0xC0,0x21",
+  "ja": "どちらにも番号 0xC0,0x21 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "SRP-AES-256-CBC-SHA",
+  "registered": "tls-cipher-suites/TLS_SRP_SHA_WITH_AES_256_CBC_SHA",
+  "en": "both carry the number 0xC0,0x20",
+  "ja": "どちらにも番号 0xC0,0x20 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "RSA-PSK-AES256-CBC-SHA384",
+  "registered": "tls-cipher-suites/TLS_RSA_PSK_WITH_AES_256_CBC_SHA384",
+  "en": "both carry the number 0x00,0xB7",
+  "ja": "どちらにも番号 0x00,0xB7 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-PSK-AES256-CBC-SHA384",
+  "registered": "tls-cipher-suites/TLS_DHE_PSK_WITH_AES_256_CBC_SHA384",
+  "en": "both carry the number 0x00,0xB3",
+  "ja": "どちらにも番号 0x00,0xB3 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "RSA-PSK-AES256-CBC-SHA",
+  "registered": "tls-cipher-suites/TLS_RSA_PSK_WITH_AES_256_CBC_SHA",
+  "en": "both carry the number 0x00,0x95",
+  "ja": "どちらにも番号 0x00,0x95 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-PSK-AES256-CBC-SHA",
+  "registered": "tls-cipher-suites/TLS_DHE_PSK_WITH_AES_256_CBC_SHA",
+  "en": "both carry the number 0x00,0x91",
+  "ja": "どちらにも番号 0x00,0x91 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-PSK-CAMELLIA256-SHA384",
+  "registered": "tls-cipher-suites/TLS_ECDHE_PSK_WITH_CAMELLIA_256_CBC_SHA384",
+  "en": "both carry the number 0xC0,0x9B",
+  "ja": "どちらにも番号 0xC0,0x9B が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "RSA-PSK-CAMELLIA256-SHA384",
+  "registered": "tls-cipher-suites/TLS_RSA_PSK_WITH_CAMELLIA_256_CBC_SHA384",
+  "en": "both carry the number 0xC0,0x99",
+  "ja": "どちらにも番号 0xC0,0x99 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-PSK-CAMELLIA256-SHA384",
+  "registered": "tls-cipher-suites/TLS_DHE_PSK_WITH_CAMELLIA_256_CBC_SHA384",
+  "en": "both carry the number 0xC0,0x97",
+  "ja": "どちらにも番号 0xC0,0x97 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "AES256-SHA",
+  "registered": "tls-cipher-suites/TLS_RSA_WITH_AES_256_CBC_SHA",
+  "en": "both carry the number 0x00,0x35",
+  "ja": "どちらにも番号 0x00,0x35 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "CAMELLIA256-SHA",
+  "registered": "tls-cipher-suites/TLS_RSA_WITH_CAMELLIA_256_CBC_SHA",
+  "en": "both carry the number 0x00,0x84",
+  "ja": "どちらにも番号 0x00,0x84 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "PSK-AES256-CBC-SHA384",
+  "registered": "tls-cipher-suites/TLS_PSK_WITH_AES_256_CBC_SHA384",
+  "en": "both carry the number 0x00,0xAF",
+  "ja": "どちらにも番号 0x00,0xAF が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "PSK-AES256-CBC-SHA",
+  "registered": "tls-cipher-suites/TLS_PSK_WITH_AES_256_CBC_SHA",
+  "en": "both carry the number 0x00,0x8D",
+  "ja": "どちらにも番号 0x00,0x8D が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "PSK-CAMELLIA256-SHA384",
+  "registered": "tls-cipher-suites/TLS_PSK_WITH_CAMELLIA_256_CBC_SHA384",
+  "en": "both carry the number 0xC0,0x95",
+  "ja": "どちらにも番号 0xC0,0x95 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-PSK-AES128-CBC-SHA256",
+  "registered": "tls-cipher-suites/TLS_ECDHE_PSK_WITH_AES_128_CBC_SHA256",
+  "en": "both carry the number 0xC0,0x37",
+  "ja": "どちらにも番号 0xC0,0x37 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-PSK-AES128-CBC-SHA",
+  "registered": "tls-cipher-suites/TLS_ECDHE_PSK_WITH_AES_128_CBC_SHA",
+  "en": "both carry the number 0xC0,0x35",
+  "ja": "どちらにも番号 0xC0,0x35 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "SRP-DSS-AES-128-CBC-SHA",
+  "registered": "tls-cipher-suites/TLS_SRP_SHA_DSS_WITH_AES_128_CBC_SHA",
+  "en": "both carry the number 0xC0,0x1F",
+  "ja": "どちらにも番号 0xC0,0x1F が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "SRP-RSA-AES-128-CBC-SHA",
+  "registered": "tls-cipher-suites/TLS_SRP_SHA_RSA_WITH_AES_128_CBC_SHA",
+  "en": "both carry the number 0xC0,0x1E",
+  "ja": "どちらにも番号 0xC0,0x1E が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "SRP-AES-128-CBC-SHA",
+  "registered": "tls-cipher-suites/TLS_SRP_SHA_WITH_AES_128_CBC_SHA",
+  "en": "both carry the number 0xC0,0x1D",
+  "ja": "どちらにも番号 0xC0,0x1D が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "RSA-PSK-AES128-CBC-SHA256",
+  "registered": "tls-cipher-suites/TLS_RSA_PSK_WITH_AES_128_CBC_SHA256",
+  "en": "both carry the number 0x00,0xB6",
+  "ja": "どちらにも番号 0x00,0xB6 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-PSK-AES128-CBC-SHA256",
+  "registered": "tls-cipher-suites/TLS_DHE_PSK_WITH_AES_128_CBC_SHA256",
+  "en": "both carry the number 0x00,0xB2",
+  "ja": "どちらにも番号 0x00,0xB2 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "RSA-PSK-AES128-CBC-SHA",
+  "registered": "tls-cipher-suites/TLS_RSA_PSK_WITH_AES_128_CBC_SHA",
+  "en": "both carry the number 0x00,0x94",
+  "ja": "どちらにも番号 0x00,0x94 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-PSK-AES128-CBC-SHA",
+  "registered": "tls-cipher-suites/TLS_DHE_PSK_WITH_AES_128_CBC_SHA",
+  "en": "both carry the number 0x00,0x90",
+  "ja": "どちらにも番号 0x00,0x90 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-PSK-CAMELLIA128-SHA256",
+  "registered": "tls-cipher-suites/TLS_ECDHE_PSK_WITH_CAMELLIA_128_CBC_SHA256",
+  "en": "both carry the number 0xC0,0x9A",
+  "ja": "どちらにも番号 0xC0,0x9A が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "RSA-PSK-CAMELLIA128-SHA256",
+  "registered": "tls-cipher-suites/TLS_RSA_PSK_WITH_CAMELLIA_128_CBC_SHA256",
+  "en": "both carry the number 0xC0,0x98",
+  "ja": "どちらにも番号 0xC0,0x98 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-PSK-CAMELLIA128-SHA256",
+  "registered": "tls-cipher-suites/TLS_DHE_PSK_WITH_CAMELLIA_128_CBC_SHA256",
+  "en": "both carry the number 0xC0,0x96",
+  "ja": "どちらにも番号 0xC0,0x96 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "AES128-SHA",
+  "registered": "tls-cipher-suites/TLS_RSA_WITH_AES_128_CBC_SHA",
+  "en": "both carry the number 0x00,0x2F",
+  "ja": "どちらにも番号 0x00,0x2F が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "CAMELLIA128-SHA",
+  "registered": "tls-cipher-suites/TLS_RSA_WITH_CAMELLIA_128_CBC_SHA",
+  "en": "both carry the number 0x00,0x41",
+  "ja": "どちらにも番号 0x00,0x41 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "PSK-AES128-CBC-SHA256",
+  "registered": "tls-cipher-suites/TLS_PSK_WITH_AES_128_CBC_SHA256",
+  "en": "both carry the number 0x00,0xAE",
+  "ja": "どちらにも番号 0x00,0xAE が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "PSK-AES128-CBC-SHA",
+  "registered": "tls-cipher-suites/TLS_PSK_WITH_AES_128_CBC_SHA",
+  "en": "both carry the number 0x00,0x8C",
+  "ja": "どちらにも番号 0x00,0x8C が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "PSK-CAMELLIA128-SHA256",
+  "registered": "tls-cipher-suites/TLS_PSK_WITH_CAMELLIA_128_CBC_SHA256",
+  "en": "both carry the number 0xC0,0x94",
+  "ja": "どちらにも番号 0xC0,0x94 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-ECDSA-NULL-SHA",
+  "registered": "tls-cipher-suites/TLS_ECDHE_ECDSA_WITH_NULL_SHA",
+  "en": "both carry the number 0xC0,0x06",
+  "ja": "どちらにも番号 0xC0,0x06 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-RSA-NULL-SHA",
+  "registered": "tls-cipher-suites/TLS_ECDHE_RSA_WITH_NULL_SHA",
+  "en": "both carry the number 0xC0,0x10",
+  "ja": "どちらにも番号 0xC0,0x10 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "AECDH-NULL-SHA",
+  "registered": "tls-cipher-suites/TLS_ECDH_anon_WITH_NULL_SHA",
+  "en": "both carry the number 0xC0,0x15",
+  "ja": "どちらにも番号 0xC0,0x15 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "NULL-SHA256",
+  "registered": "tls-cipher-suites/TLS_RSA_WITH_NULL_SHA256",
+  "en": "both carry the number 0x00,0x3B",
+  "ja": "どちらにも番号 0x00,0x3B が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-PSK-NULL-SHA384",
+  "registered": "tls-cipher-suites/TLS_ECDHE_PSK_WITH_NULL_SHA384",
+  "en": "both carry the number 0xC0,0x3B",
+  "ja": "どちらにも番号 0xC0,0x3B が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-PSK-NULL-SHA256",
+  "registered": "tls-cipher-suites/TLS_ECDHE_PSK_WITH_NULL_SHA256",
+  "en": "both carry the number 0xC0,0x3A",
+  "ja": "どちらにも番号 0xC0,0x3A が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "ECDHE-PSK-NULL-SHA",
+  "registered": "tls-cipher-suites/TLS_ECDHE_PSK_WITH_NULL_SHA",
+  "en": "both carry the number 0xC0,0x39",
+  "ja": "どちらにも番号 0xC0,0x39 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "RSA-PSK-NULL-SHA384",
+  "registered": "tls-cipher-suites/TLS_RSA_PSK_WITH_NULL_SHA384",
+  "en": "both carry the number 0x00,0xB9",
+  "ja": "どちらにも番号 0x00,0xB9 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "RSA-PSK-NULL-SHA256",
+  "registered": "tls-cipher-suites/TLS_RSA_PSK_WITH_NULL_SHA256",
+  "en": "both carry the number 0x00,0xB8",
+  "ja": "どちらにも番号 0x00,0xB8 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-PSK-NULL-SHA384",
+  "registered": "tls-cipher-suites/TLS_DHE_PSK_WITH_NULL_SHA384",
+  "en": "both carry the number 0x00,0xB5",
+  "ja": "どちらにも番号 0x00,0xB5 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-PSK-NULL-SHA256",
+  "registered": "tls-cipher-suites/TLS_DHE_PSK_WITH_NULL_SHA256",
+  "en": "both carry the number 0x00,0xB4",
+  "ja": "どちらにも番号 0x00,0xB4 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "RSA-PSK-NULL-SHA",
+  "registered": "tls-cipher-suites/TLS_RSA_PSK_WITH_NULL_SHA",
+  "en": "both carry the number 0x00,0x2E",
+  "ja": "どちらにも番号 0x00,0x2E が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "DHE-PSK-NULL-SHA",
+  "registered": "tls-cipher-suites/TLS_DHE_PSK_WITH_NULL_SHA",
+  "en": "both carry the number 0x00,0x2D",
+  "ja": "どちらにも番号 0x00,0x2D が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "NULL-SHA",
+  "registered": "tls-cipher-suites/TLS_RSA_WITH_NULL_SHA",
+  "en": "both carry the number 0x00,0x02",
+  "ja": "どちらにも番号 0x00,0x02 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "NULL-MD5",
+  "registered": "tls-cipher-suites/TLS_RSA_WITH_NULL_MD5",
+  "en": "both carry the number 0x00,0x01",
+  "ja": "どちらにも番号 0x00,0x01 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "PSK-NULL-SHA384",
+  "registered": "tls-cipher-suites/TLS_PSK_WITH_NULL_SHA384",
+  "en": "both carry the number 0x00,0xB1",
+  "ja": "どちらにも番号 0x00,0xB1 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "PSK-NULL-SHA256",
+  "registered": "tls-cipher-suites/TLS_PSK_WITH_NULL_SHA256",
+  "en": "both carry the number 0x00,0xB0",
+  "ja": "どちらにも番号 0x00,0xB0 が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "PSK-NULL-SHA",
+  "registered": "tls-cipher-suites/TLS_PSK_WITH_NULL_SHA",
+  "en": "both carry the number 0x00,0x2C",
+  "ja": "どちらにも番号 0x00,0x2C が付いています",
+  "url": "https://docs.openssl.org/4.1/man1/openssl-ciphers/"
+ },
+ {
+  "name": "RSA-SHA1",
+  "registered": "cose-algorithms/RS1",
+  "en": "identifier 1.2.840.113549.1.1.5, RFC 8017, A.2.4",
+  "ja": "識別子 1.2.840.113549.1.1.5、RFC 8017 付録A.2.4",
+  "url": "https://www.rfc-editor.org/rfc/rfc8017.html#appendix-A.2.4"
+ },
+ {
+  "name": "sha1WithRSAEncryption",
+  "registered": "cose-algorithms/RS1",
+  "en": "identifier 1.2.840.113549.1.1.5, RFC 8017, A.2.4",
+  "ja": "識別子 1.2.840.113549.1.1.5、RFC 8017 付録A.2.4",
+  "url": "https://www.rfc-editor.org/rfc/rfc8017.html#appendix-A.2.4"
+ },
+ {
+  "name": "RSA-SHA256",
+  "registered": "jose-algorithms/RS256",
+  "en": "identifier 1.2.840.113549.1.1.11, RFC 7518, A.1",
+  "ja": "識別子 1.2.840.113549.1.1.11、RFC 7518 付録A.1",
+  "url": "https://www.rfc-editor.org/rfc/rfc7518.html#appendix-A.1"
+ },
+ {
+  "name": "sha256WithRSAEncryption",
+  "registered": "jose-algorithms/RS256",
+  "en": "identifier 1.2.840.113549.1.1.11, RFC 7518, A.1",
+  "ja": "識別子 1.2.840.113549.1.1.11、RFC 7518 付録A.1",
+  "url": "https://www.rfc-editor.org/rfc/rfc7518.html#appendix-A.1"
+ },
+ {
+  "name": "RSA-SHA384",
+  "registered": "jose-algorithms/RS384",
+  "en": "identifier 1.2.840.113549.1.1.12, RFC 7518, A.1",
+  "ja": "識別子 1.2.840.113549.1.1.12、RFC 7518 付録A.1",
+  "url": "https://www.rfc-editor.org/rfc/rfc7518.html#appendix-A.1"
+ },
+ {
+  "name": "sha384WithRSAEncryption",
+  "registered": "jose-algorithms/RS384",
+  "en": "identifier 1.2.840.113549.1.1.12, RFC 7518, A.1",
+  "ja": "識別子 1.2.840.113549.1.1.12、RFC 7518 付録A.1",
+  "url": "https://www.rfc-editor.org/rfc/rfc7518.html#appendix-A.1"
+ },
+ {
+  "name": "RSA-SHA512",
+  "registered": "jose-algorithms/RS512",
+  "en": "identifier 1.2.840.113549.1.1.13, RFC 7518, A.1",
+  "ja": "識別子 1.2.840.113549.1.1.13、RFC 7518 付録A.1",
+  "url": "https://www.rfc-editor.org/rfc/rfc7518.html#appendix-A.1"
+ },
+ {
+  "name": "sha512WithRSAEncryption",
+  "registered": "jose-algorithms/RS512",
+  "en": "identifier 1.2.840.113549.1.1.13, RFC 7518, A.1",
+  "ja": "識別子 1.2.840.113549.1.1.13、RFC 7518 付録A.1",
+  "url": "https://www.rfc-editor.org/rfc/rfc7518.html#appendix-A.1"
+ },
+ {
+  "name": "ecdsa-with-SHA256",
+  "registered": "cose-algorithms/ES256",
+  "en": "identifier 1.2.840.10045.4.3.2, RFC 5758, 3.2",
+  "ja": "識別子 1.2.840.10045.4.3.2、RFC 5758 3.2節",
+  "url": "https://www.rfc-editor.org/rfc/rfc5758.html#section-3.2"
+ },
+ {
+  "name": "ecdsa-with-SHA384",
+  "registered": "cose-algorithms/ES384",
+  "en": "identifier 1.2.840.10045.4.3.3, RFC 5758, 3.2",
+  "ja": "識別子 1.2.840.10045.4.3.3、RFC 5758 3.2節",
+  "url": "https://www.rfc-editor.org/rfc/rfc5758.html#section-3.2"
+ },
+ {
+  "name": "ecdsa-with-SHA512",
+  "registered": "cose-algorithms/ES512",
+  "en": "identifier 1.2.840.10045.4.3.4, RFC 5758, 3.2",
+  "ja": "識別子 1.2.840.10045.4.3.4、RFC 5758 3.2節",
+  "url": "https://www.rfc-editor.org/rfc/rfc5758.html#section-3.2"
+ },
+ {
+  "name": "prime256v1",
+  "registered": "jose-curves/P-256",
+  "en": "RFC 8422, Appendix A, Table 4",
+  "ja": "RFC 8422 付録A の表4",
+  "url": "https://www.rfc-editor.org/rfc/rfc8422.html#appendix-A"
+ }
+]

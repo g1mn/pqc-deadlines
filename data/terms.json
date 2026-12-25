@@ -1,0 +1,11 @@
+{
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "lic": {
+  "ja": "このデータは CC BY 4.0 で使えます。出典に「暗号の期限データ」と書いてください。この条件は私たちが作ったデータだけに当てはまります。引用した原文の文書の権利は、各機関にあります。",
+  "en": "You may use this data under CC BY 4.0. Please credit “Crypto deadline data”. This covers only the data we made. Rights in the source documents we cite stay with each agency."
+ },
+ "keep": {
+  "ja": "応募後1年間は管理を続け、原文を毎週自動で点検します。",
+  "en": "We will maintain it for one year after the contest entry and check the source documents automatically every week."
+ }
+}

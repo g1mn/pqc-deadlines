@@ -1,0 +1,32 @@
+[
+ {
+  "document": "nist-ir8547",
+  "locator": "Table 5, p. 17",
+  "page": 17,
+  "mustContain": "ML-KEM is the only approved post-quantum key-establishment scheme",
+  "usage": "key-establishment",
+  "algorithm": "ml-kem",
+  "standard": "FIPS 203",
+  "standardUrl": "https://csrc.nist.gov/pubs/fips/203/final"
+ },
+ {
+  "document": "nist-ir8547",
+  "locator": "Table 3, p. 16",
+  "page": 16,
+  "mustContain": "[FIPS204]",
+  "usage": "signature",
+  "algorithm": "ml-dsa",
+  "standard": "FIPS 204",
+  "standardUrl": "https://csrc.nist.gov/pubs/fips/204/final"
+ },
+ {
+  "document": "nist-ir8547",
+  "locator": "Table 3, p. 16",
+  "page": 16,
+  "mustContain": "[FIPS205]",
+  "usage": "signature",
+  "algorithm": "slh-dsa",
+  "standard": "FIPS 205",
+  "standardUrl": "https://csrc.nist.gov/pubs/fips/205/final"
+ }
+]

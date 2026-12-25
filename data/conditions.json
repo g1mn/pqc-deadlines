@@ -1,0 +1,121 @@
+{
+ "eccg-3-limits": {
+  "document": "eccg-acm-3.0",
+  "page": 5,
+  "mustContain": "do not fully reflect the state of the art and suffer from some security",
+  "en": "It does not fully reflect the state of the art and offers less assurance than the recommended mechanisms.",
+  "ja": "最新の水準を十分に反映しておらず、推奨方式と比べて安全性の保証に限界がある。"
+ },
+ "eccg-3-new-systems": {
+  "document": "eccg-acm-3.0",
+  "page": 5,
+  "mustContain": "Such mechanisms should not be used in new cryptographic systems without justification",
+  "en": "Phase it out as soon as practical. Do not use it in new systems without justification.",
+  "ja": "できるだけ早く使用をやめる。正当な理由なしに新しいシステムで使わない。"
+ },
+ "eccg-3-quantum-ec": {
+  "document": "eccg-acm-3.0",
+  "page": 29,
+  "mustContain": "the discrete logarithm on elliptic curves primitive shall not be used without being combined with a quantum resistant mechanism",
+  "en": "Where resistance to quantum computers is required, do not use elliptic curves without combining it with a quantum-resistant mechanism.",
+  "ja": "量子コンピュータへの耐性が必要な場面では、楕円曲線を単独で使わず、耐量子の方式と組み合わせる。"
+ },
+ "eccg-3-quantum-rsa": {
+  "document": "eccg-acm-3.0",
+  "page": 26,
+  "mustContain": "the RSA primitive shall not be used without being combined with a quantum resistant mechanism",
+  "en": "Where resistance to quantum computers is required, do not use RSA without combining it with a quantum-resistant mechanism.",
+  "ja": "量子コンピュータへの耐性が必要な場面では、RSA を単独で使わず、耐量子の方式と組み合わせる。"
+ },
+ "eccg-3-quantum-dh": {
+  "document": "eccg-acm-3.0",
+  "page": 28,
+  "mustContain": "the discrete logarithm in finite fields primitive shall not be used without being",
+  "en": "Where resistance to quantum computers is required, do not use finite-field DH without combining it with a quantum-resistant mechanism.",
+  "ja": "量子コンピュータへの耐性が必要な場面では、有限体の DH を単独で使わず、耐量子の方式と組み合わせる。"
+ },
+ "eccg-2-new-systems": {
+  "document": "eccg-acm-2.0",
+  "page": 6,
+  "mustContain": "the use of legacy mechanisms in such systems must be justified by reasons of backwards compatibility",
+  "en": "In new systems, use it only for backward compatibility.",
+  "ja": "新しいシステムで使うには、後方互換などの理由が必要。"
+ },
+ "sogis-1.2-new-systems": {
+  "document": "sogis-acm-1.2",
+  "page": 6,
+  "mustContain": "the use of legacy mechanisms in such systems must be justified by reasons of backwards compatibility",
+  "en": "In new systems, use it only for backward compatibility.",
+  "ja": "新しいシステムで使うには、後方互換などの理由が必要。"
+ },
+ "sogis-1.0-phase-out": {
+  "document": "sogis-acm-1.0",
+  "page": 6,
+  "mustContain": "phased out because they do no longer fully reflect the state of the art",
+  "en": "To be phased out gradually.",
+  "ja": "段階的に使用をやめていく方式。"
+ },
+ "sogis-1.1-phase-out": {
+  "document": "sogis-acm-1.1",
+  "page": 6,
+  "mustContain": "phased out because they do no longer fully reflect the state of the art",
+  "en": "To be phased out gradually.",
+  "ja": "段階的に使用をやめていく方式。"
+ },
+ "eccg-3-recommended": {
+  "document": "eccg-acm-3.0",
+  "page": 5,
+  "mustContain": "recommended mechanisms, that fully reflect the state of the art in cryptography",
+  "en": "R means that the mechanism fully reflects the state of the art.",
+  "ja": "R は、最新の水準を十分に反映した方式を指す。"
+ },
+ "eccg-3-kem-combine": {
+  "document": "eccg-acm-3.0",
+  "page": 38,
+  "mustContain": "they shall be combined with a classical cryptomechanism",
+  "en": "Do not use it on its own. Combine it with a classical method.",
+  "ja": "単独では使わず、従来の方式と組み合わせる。"
+ },
+ "eccg-3-kem-size": {
+  "document": "eccg-acm-3.0",
+  "page": 38,
+  "mustContain": "rameter size, either ML-KEM-1024 or ML-KEM-768",
+  "en": "Choose ML-KEM-1024 or ML-KEM-768.",
+  "ja": "大きさは ML-KEM-1024 か ML-KEM-768 が勧められている。"
+ },
+ "eccg-3-sig-combine": {
+  "document": "eccg-acm-3.0",
+  "page": 35,
+  "mustContain": "way to provide the intended security functionality, but should be combined with a classically secure",
+  "en": "Do not use it on its own. Combine it with a classical method.",
+  "ja": "単独では使わず、従来の方式と組み合わせる。"
+ },
+ "eccg-3-sig-size": {
+  "document": "eccg-acm-3.0",
+  "page": 36,
+  "mustContain": "eter size, either ML-DSA-87 or ML-DSA-65",
+  "en": "Choose ML-DSA-87 or ML-DSA-65.",
+  "ja": "大きさは ML-DSA-87 か ML-DSA-65 が勧められている。"
+ },
+ "eccg-3-hash-alone": {
+  "document": "eccg-acm-3.0",
+  "page": 35,
+  "mustContain": "As a consequence, they can be used in a standalone way",
+  "en": "It can be used on its own.",
+  "ja": "単独で使える。"
+ },
+ "nist-hybrid-validated": {
+  "document": "nist-ir8547",
+  "page": 18,
+  "mustContain": "the combination can be FIPS 140-validated, even if other inputs are disallowed",
+  "en": "The other methods may even be disallowed ones.",
+  "ja": "残りの方式は、利用不可のものでもよい。"
+ },
+ "nist-hybrid-temporary": {
+  "document": "nist-ir8547",
+  "page": 10,
+  "mustContain": "used, hybrid solutions are typically expected to be temporary measures that lead to a second",
+  "en": "Combining is expected to be temporary, followed by a second move to post-quantum methods only.",
+  "ja": "組み合わせは一時的な手段で、いずれ耐量子計算機暗号だけに移ると見込まれている。"
+ }
+}

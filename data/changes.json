@@ -1,0 +1,103 @@
+[
+ {
+  "id": "nist-ir8547-2030-step-widened",
+  "kind": "widened",
+  "fromDocument": "nist-ir8547-ipd",
+  "toDocument": "nist-ir8547",
+  "from": [
+   "nist-ir8547-ipd/ecdsa-sign-112-deprecate",
+   "nist-ir8547-ipd/rsa-sign-112-deprecate",
+   "nist-ir8547-ipd/dh-kex-112-deprecate",
+   "nist-ir8547-ipd/ecdh-kex-112-deprecate",
+   "nist-ir8547-ipd/rsa-kex-112-deprecate"
+  ],
+  "to": [
+   "nist-ir8547/ecdsa-sign-deprecate",
+   "nist-ir8547/eddsa-sign-deprecate",
+   "nist-ir8547/rsa-sign-deprecate",
+   "nist-ir8547/dh-kex-deprecate",
+   "nist-ir8547/ecdh-kex-deprecate",
+   "nist-ir8547/rsa-kex-deprecate"
+  ],
+  "evidence": "Draft: Tables 2 and 4, p. 13-14. Final: Tables 2 and 4, p. 15-17.",
+  "note": "The draft marked 112-bit algorithms as deprecated after 2030. The final edition does so at every strength, so RSA-3072 is now included. The 2035 end date did not move.",
+  "noteJa": "草案では、2030年の後に非推奨となるのは112ビット強度だけでした。確定版では、すべての強度が対象になりました。2035年の後に使用不可となる点は変わりません。"
+ },
+ {
+  "id": "kr-critical-2031",
+  "kind": "moved",
+  "fromDocument": "kr-msit-2023-07-12",
+  "toDocument": "kr-nis-2026-11-16",
+  "from": [
+   "kr-msit-2023-07-12/national-2035"
+  ],
+  "to": [
+   "kr-nis-2026-11-16/critical-2031"
+  ],
+  "evidence": "The 2026-11-16 release (p. 1) says the target for critical systems was moved from 2035 to 2031. The 2023 release (p. 3) gives 2035.",
+  "note": "Korea brought the target for critical systems forward from 2035 to 2031.",
+  "noteJa": "韓国は、重要システムの移行目標を2035年から2031年に早めました。"
+ },
+ {
+  "id": "sogis-rsa-2024",
+  "kind": "moved",
+  "fromDocument": "sogis-acm-1.0",
+  "toDocument": "sogis-acm-1.1",
+  "from": [
+   "sogis-acm-1.0/rsa-1900"
+  ],
+  "to": [
+   "sogis-acm-1.1/rsa-1900"
+  ],
+  "evidence": "1.0: p. 6 and 23. 1.1: p. 23.",
+  "note": "The end for RSA between 1900 and 3000 bits moved from 2020 to 2024.",
+  "noteJa": "1900ビットから3000ビット未満の RSA の終わりは、2020年から2024年に延びました。"
+ },
+ {
+  "id": "sogis-rsa-2025",
+  "kind": "moved",
+  "fromDocument": "sogis-acm-1.1",
+  "toDocument": "sogis-acm-1.2",
+  "from": [
+   "sogis-acm-1.1/rsa-1900"
+  ],
+  "to": [
+   "sogis-acm-1.2/rsa-1900"
+  ],
+  "evidence": "1.1: p. 23. 1.2: p. 23-24.",
+  "note": "The end for RSA between 1900 and 3000 bits moved again, from 2024 to 2025.",
+  "noteJa": "1900ビットから3000ビット未満の RSA の終わりは、2024年から2025年にもう一度延びました。"
+ },
+ {
+  "id": "eccg-ecdhe-2033",
+  "kind": "moved",
+  "fromDocument": "eccg-acm-2.0",
+  "toDocument": "eccg-acm-3.0",
+  "from": [
+   "eccg-acm-2.0/tls-ecdhe"
+  ],
+  "to": [
+   "eccg-acm-3.0/tls-ecdhe"
+  ],
+  "evidence": "2.0: p. 5 and 38. 3.0: p. 5 and 40.",
+  "note": "The guaranteed minimum for these ECDHE suites moved from 2031 to 2033.",
+  "noteJa": "ECDHE を使うスイートが少なくとも認められる年は、2031年から2033年に延びました。"
+ },
+ {
+  "id": "eccg-dhe-rsa-end",
+  "kind": "narrowed",
+  "fromDocument": "eccg-acm-2.0",
+  "toDocument": "eccg-acm-3.0",
+  "from": [
+   "eccg-acm-2.0/tls-dhe-rsa",
+   "eccg-acm-2.0/tls-rsa-kex"
+  ],
+  "to": [
+   "eccg-acm-3.0/tls-dhe-rsa",
+   "eccg-acm-3.0/tls-rsa-kex"
+  ],
+  "evidence": "2.0: p. 5 and 38. 3.0: p. 5 and 40.",
+  "note": "For suites with DHE or RSA key exchange, 'at least until 2031' became a fixed end on 2031-12-31.",
+  "noteJa": "DHE や RSA で鍵を渡すスイートは、「少なくとも2031年まで」から「2031年末で終わり」に変わりました。"
+ }
+]

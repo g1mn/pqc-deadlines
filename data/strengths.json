@@ -1,0 +1,154 @@
+[
+ {
+  "document": "cryptrec-ls-0003-2022r1",
+  "locator": "表 2, p. 8",
+  "page": 8,
+  "bits": 112,
+  "names": {
+   "p-224": "P-224",
+   "b-233": "B-233",
+   "k-233": "K-233",
+   "rsa-2048": "k = 2048",
+   "ff-2048": "(L, N) = (2048, 224)"
+  },
+  "algorithms": {
+   "p-224": [
+    "ecdh",
+    "ecdsa"
+   ],
+   "b-233": [
+    "ecdh",
+    "ecdsa"
+   ],
+   "k-233": [
+    "ecdh",
+    "ecdsa"
+   ],
+   "rsa-2048": [
+    "rsa"
+   ],
+   "ff-2048": [
+    "dh",
+    "dsa"
+   ]
+  }
+ },
+ {
+  "document": "cryptrec-ls-0003-2022r1",
+  "locator": "表 2, p. 8",
+  "page": 8,
+  "bits": 128,
+  "names": {
+   "p-256": "P-256",
+   "b-283": "B-283",
+   "k-283": "K-283",
+   "curve25519": "Curve25519",
+   "edwards25519": "Edwards25519",
+   "rsa-3072": "k = 3072",
+   "ff-3072": "(L, N) = (3072, 256)"
+  },
+  "algorithms": {
+   "p-256": [
+    "ecdh",
+    "ecdsa"
+   ],
+   "b-283": [
+    "ecdh",
+    "ecdsa"
+   ],
+   "k-283": [
+    "ecdh",
+    "ecdsa"
+   ],
+   "curve25519": [
+    "ecdh"
+   ],
+   "edwards25519": [
+    "eddsa"
+   ],
+   "rsa-3072": [
+    "rsa"
+   ],
+   "ff-3072": [
+    "dh",
+    "dsa"
+   ]
+  }
+ },
+ {
+  "document": "cryptrec-ls-0003-2022r1",
+  "locator": "表 2, p. 8",
+  "page": 8,
+  "bits": 192,
+  "names": {
+   "p-384": "P-384",
+   "b-409": "B-409",
+   "k-409": "K-409",
+   "curve448": "Curve448",
+   "edwards448": "Edwards448",
+   "rsa-7680": "k = 7680",
+   "ff-7680": "(L, N) = (7680, 384)"
+  },
+  "algorithms": {
+   "p-384": [
+    "ecdh",
+    "ecdsa"
+   ],
+   "b-409": [
+    "ecdh",
+    "ecdsa"
+   ],
+   "k-409": [
+    "ecdh",
+    "ecdsa"
+   ],
+   "curve448": [
+    "ecdh"
+   ],
+   "edwards448": [
+    "eddsa"
+   ],
+   "rsa-7680": [
+    "rsa"
+   ],
+   "ff-7680": [
+    "dh",
+    "dsa"
+   ]
+  }
+ },
+ {
+  "document": "cryptrec-ls-0003-2022r1",
+  "locator": "表 2, p. 8",
+  "page": 8,
+  "bits": 256,
+  "names": {
+   "p-521": "P-521",
+   "b-571": "B-571",
+   "k-571": "K-571",
+   "rsa-15360": "k = 15360",
+   "ff-15360": "(L, N) = (15360, 512)"
+  },
+  "algorithms": {
+   "p-521": [
+    "ecdh",
+    "ecdsa"
+   ],
+   "b-571": [
+    "ecdh",
+    "ecdsa"
+   ],
+   "k-571": [
+    "ecdh",
+    "ecdsa"
+   ],
+   "rsa-15360": [
+    "rsa"
+   ],
+   "ff-15360": [
+    "dh",
+    "dsa"
+   ]
+  }
+ }
+]

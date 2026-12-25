@@ -1,0 +1,13 @@
+<!doctype html><html lang="ja" data-theme="light" data-root="{{root}}"{{who}}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{title}}</title><meta name="description" content="{{desc}}">
+<link rel="alternate" type="text/turtle" href="{{root}}pqc-deadlines.ttl"><link rel="alternate" type="application/ld+json" href="{{root}}pqc-deadlines.jsonld"><link rel="stylesheet" href="{{root}}style.css"></head><body>
+<header><a class="name" href="{{root}}./" data-t="site"></a><nav><button id="lang" type="button"></button><button id="theme" type="button" data-t="theme"></button></nav></header>
+<main>
+<h1 data-t="h1"></h1><p class="who" data-t="who"></p>
+<form id="f" action="{{root}}names.html"><label for="q" data-t="label"></label><div><input id="q" autocomplete="off" spellcheck="false" list="names"><datalist id="names"></datalist><button data-t="go"></button></div><p class="ex"><span data-t="ex"></span> <button type="button" id="exc" data-t="exWeb"></button> <button type="button" data-q="ssh-ed25519" data-t="exSsh"></button> <button type="button" data-q="RSA-2048" data-t="exRsa"></button> <a href="{{root}}names.html" data-t="list"></a></p></form>
+<details id="cd"><summary data-t="cs"></summary><p data-t="cp"></p><input type="file" id="cf" accept=".pem,.crt,.cer,.der" aria-label="PEM / DER"><textarea id="ct" spellcheck="false" placeholder="-----BEGIN CERTIFICATE-----" aria-label="PEM"></textarea><p id="ce" role="alert"></p></details>
+<p id="load" role="status" hidden></p>
+<section id="ans" aria-live="polite">{{ans}}</section>
+<section id="sq" hidden><h2 data-t="sqh"></h2><p data-t="sqp"></p><p data-t="out"></p><div id="eg"></div><textarea id="sparql" spellcheck="false" aria-label="SPARQL"></textarea><button id="run" type="button" data-t="run"></button><div id="res" class="scroll"></div></section>
+<footer><p data-t="note"></p><p><span data-t="dl"></span> <a href="{{root}}pqc-deadlines.ttl">Turtle</a> <a href="{{root}}pqc-deadlines.jsonld">JSON-LD</a> <a href="{{root}}pqc-deadlines.csv">CSV</a> <span data-t="csv"></span> <a href="{{root}}pqc-deadlines.csv-metadata.json">CSVW</a></p><p><a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a> <span data-t="lic"></span></p><p data-t="keep"></p><p><a href="{{root}}record.html" data-t="record"></a></p></footer>
+</main><script type="module" src="{{root}}app.js"></script></body></html>

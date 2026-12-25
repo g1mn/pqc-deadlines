@@ -1,0 +1,66 @@
+@prefix pqd: <https://w3id.org/pqc-deadlines/ns#> .
+@prefix c: <https://w3id.org/pqc-deadlines/concept/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+pqd: a owl:Ontology ; rdfs:label "PQC deadline vocabulary"@en .
+
+pqd:Milestone a owl:Class ; rdfs:label "Milestone"@en, "期限"@ja ;
+  rdfs:comment "One dated statement about moving away from quantum-vulnerable cryptography, as one edition of one official document gives it."@en .
+pqd:Document a owl:Class ; rdfs:subClassOf dcterms:BibliographicResource, prov:Entity ; rdfs:label "Document edition"@en, "文書(版)"@ja .
+
+pqd:document a owl:ObjectProperty ; rdfs:subPropertyOf dcterms:source ; rdfs:domain pqd:Milestone ; rdfs:range pqd:Document .
+pqd:locator a owl:DatatypeProperty ; rdfs:comment "Section, table or page in that edition."@en .
+pqd:action a owl:ObjectProperty ; rdfs:range skos:Concept .
+pqd:usage a owl:ObjectProperty ; rdfs:range skos:Concept .
+pqd:algorithm a owl:ObjectProperty ; rdfs:range skos:Concept ; rdfs:comment "Absent when the document speaks of all quantum-vulnerable public-key cryptography."@en .
+pqd:force a owl:ObjectProperty ; rdfs:range skos:Concept .
+pqd:audience a owl:ObjectProperty ; rdfs:range skos:Concept .
+pqd:boundary a owl:ObjectProperty ; rdfs:range skos:Concept .
+pqd:when a owl:DatatypeProperty ; rdfs:comment "The date, as xsd:gYear, xsd:gYearMonth or xsd:date. The datatype is the precision the document gives; we never add a day it does not state."@en .
+pqd:whenStart a owl:DatatypeProperty ; rdfs:comment "First year or day when the document gives a range; pqd:when is then the end."@en .
+pqd:derivedFrom a owl:DatatypeProperty ; rdfs:comment "Present when pqd:when is our calculation from a relative expression, such as 90 days after an order dated 2026-06-22."@en .
+pqd:year a owl:DatatypeProperty ; rdfs:range xsd:gYear ; rdfs:comment "Year of pqd:when, for sorting across precisions."@en .
+pqd:minStrength a owl:DatatypeProperty ; rdfs:comment "Lowest security strength in bits the statement covers."@en .
+pqd:maxStrength a owl:DatatypeProperty ; rdfs:comment "Highest security strength in bits the statement covers. Absent means no upper limit."@en .
+pqd:dateAsStated a owl:DatatypeProperty ; rdfs:comment "The date expression only, not the sentence."@en .
+pqd:jurisdiction a owl:DatatypeProperty ; rdfs:comment "ISO 3166-1 alpha-2, or EU."@en .
+pqd:documentStatus a owl:DatatypeProperty .
+pqd:page a owl:DatatypeProperty ; rdfs:comment "Printed page number."@en .
+pqd:checkedOn a owl:DatatypeProperty ; rdfs:comment "Day we last opened the original."@en .
+pqd:sha256 a owl:DatatypeProperty .
+
+pqd:Change a owl:Class ; rdfs:label "Change between editions"@en, "版の間の変更"@ja ;
+  rdfs:comment "One decision that altered a deadline between two editions, or in a later document that says it amends or replaces the earlier one. One change may touch many milestones and still counts once. Two agencies disagreeing is not a change."@en .
+pqd:kind a owl:ObjectProperty ; rdfs:domain pqd:Change ; rdfs:range skos:Concept .
+pqd:from a owl:ObjectProperty ; rdfs:domain pqd:Change ; rdfs:range pqd:Milestone .
+pqd:to a owl:ObjectProperty ; rdfs:domain pqd:Change ; rdfs:range pqd:Milestone .
+pqd:fromDocument a owl:ObjectProperty ; rdfs:domain pqd:Change ; rdfs:range pqd:Document .
+pqd:toDocument a owl:ObjectProperty ; rdfs:domain pqd:Change ; rdfs:range pqd:Document .
+pqd:evidence a owl:DatatypeProperty ; rdfs:comment "Where in both documents a change can be seen, or what ties another name to a registered one."@en .
+
+pqd:ProtocolName a owl:Class ; rdfs:label "Name in a protocol registry"@en, "プロトコル登録名"@ja ; rdfs:comment "A name people meet in settings and logs, as registered by IANA."@en .
+pqd:StrengthAssignment a owl:Class ; rdfs:label "Strength a document gives an algorithm"@en, "文書が定めるセキュリティ強度"@ja ; rdfs:comment "Joins an algorithm to milestones the same document states by strength only."@en .
+pqd:Replacement a owl:Class ; rdfs:label "Replacement a document names"@en, "文書が示す移行先"@ja .
+pqd:registry a owl:DatatypeProperty . pqd:registeredValue a owl:DatatypeProperty . pqd:reference a owl:DatatypeProperty .
+pqd:otherAlgorithm a owl:DatatypeProperty ; rdfs:comment "Part of a combined name we do not map yet."@en .
+pqd:nameInDocument a owl:DatatypeProperty . pqd:bits a owl:DatatypeProperty . pqd:standard a owl:ObjectProperty .
+pqd:caveat a owl:DatatypeProperty ; rdfs:comment "A limit the document itself states, needed to read its dates correctly."@en .
+pqd:Use a owl:Class ; rdfs:label "What a name uses"@en, "名前が使う方式"@ja ; rdfs:comment "A usage, an algorithm and, when the name fixes it, a curve or key size. One name can have several."@en .
+pqd:use a owl:ObjectProperty . pqd:parameter a owl:ObjectProperty ; rdfs:comment "Curve or key size."@en .
+pqd:registryRecommended a owl:DatatypeProperty ; rdfs:comment "The registry's own Recommended / OK to Implement column, copied as it is."@en .
+pqd:protocolName a owl:ObjectProperty ; rdfs:comment "The document lists this registered name itself, so no inference is needed."@en .
+pqd:keyBits a owl:DatatypeProperty . pqd:minKeyBits a owl:DatatypeProperty . pqd:maxKeyBits a owl:DatatypeProperty .
+pqd:oid a owl:DatatypeProperty ; rdfs:comment "Object identifier used in X.509 certificates (RFC 8017, 5480, 5758, 8410, NIST CSOR)."@en .
+pqd:Condition a owl:Class ; rdfs:comment "A limit that the document attaches to an allowed mechanism."@en . pqd:condition a owl:ObjectProperty ; rdfs:range pqd:Condition .
+pqd:Listing a owl:Class ; rdfs:label "Statement without a deadline"@en, "期限のない記載"@ja ; rdfs:comment "The document recommends, allows or deprecates something. It names a registered name, a hash, an algorithm, or any combination that contains an algorithm."@en .
+pqd:combines a owl:ObjectProperty ; rdfs:comment "The statement is about combinations of a classical method with this post-quantum algorithm."@en .
+pqd:hash a owl:DatatypeProperty ; rdfs:comment "Hash function inside a registered name. The deadlines in this dataset do not cover it."@en .
+pqd:cipher a owl:DatatypeProperty ; rdfs:comment "Symmetric cipher inside a registered name. The deadlines in this dataset do not cover it."@en .
+pqd:Alias a owl:Class ; rdfs:label "Name in other software"@en, "ほかのソフトウェアでの名前"@ja ; rdfs:comment "Another spelling of a registered name, such as OpenSSL's. pqd:evidence says what ties the two together: a shared code number, an object identifier or a table in an RFC. Similar spelling alone is never enough."@en .
+pqd:usedBy a owl:DatatypeProperty ; rdfs:domain pqd:Alias .

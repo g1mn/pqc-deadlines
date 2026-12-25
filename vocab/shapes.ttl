@@ -1,0 +1,32 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix pqd: <https://w3id.org/pqc-deadlines/ns#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+[] a sh:NodeShape ; sh:targetClass pqd:Milestone ;
+  sh:property [ sh:path pqd:document ; sh:class pqd:Document ; sh:minCount 1 ; sh:maxCount 1 ] ,
+    [ sh:path pqd:locator ; sh:minCount 1 ; sh:minLength 2 ] ,
+    [ sh:path pqd:action ; sh:class skos:Concept ; sh:minCount 1 ; sh:maxCount 1 ] ,
+    [ sh:path pqd:boundary ; sh:class skos:Concept ; sh:minCount 1 ; sh:maxCount 1 ] ,
+    [ sh:path pqd:force ; sh:class skos:Concept ; sh:minCount 1 ; sh:maxCount 1 ] ,
+    [ sh:path pqd:usage ; sh:class skos:Concept ; sh:minCount 1 ] ,
+    [ sh:path pqd:audience ; sh:class skos:Concept ; sh:minCount 1 ] ,
+    [ sh:path pqd:year ; sh:datatype xsd:gYear ; sh:minCount 1 ; sh:maxCount 1 ] ,
+    [ sh:path pqd:when ; sh:or ( [ sh:datatype xsd:gYear ] [ sh:datatype xsd:gYearMonth ] [ sh:datatype xsd:date ] ) ; sh:minCount 1 ; sh:maxCount 1 ] ,
+    [ sh:path pqd:dateAsStated ; sh:minCount 1 ; sh:maxLength 40 ] .
+[] a sh:NodeShape ; sh:targetClass pqd:Document ;
+  sh:property [ sh:path dcterms:title ; sh:minCount 1 ] , [ sh:path dcterms:publisher ; sh:minCount 1 ] ,
+    [ sh:path pqd:jurisdiction ; sh:pattern "^[A-Z]{2}$" ; sh:minCount 1 ] ,
+    [ sh:path schema:url ; sh:nodeKind sh:IRI ; sh:pattern "^https://" ; sh:minCount 1 ] ,
+    [ sh:path pqd:checkedOn ; sh:datatype xsd:date ; sh:minCount 1 ] , [ sh:path pqd:documentStatus ; sh:in ("draft" "final" "superseded") ; sh:minCount 1 ] .
+[] a sh:NodeShape ; sh:targetClass pqd:Change ;
+  sh:property [ sh:path pqd:kind ; sh:class skos:Concept ; sh:minCount 1 ; sh:maxCount 1 ] , [ sh:path pqd:evidence ; sh:minCount 1 ] ,
+    [ sh:path pqd:fromDocument ; sh:class pqd:Document ; sh:minCount 1 ; sh:maxCount 1 ] , [ sh:path pqd:toDocument ; sh:class pqd:Document ; sh:minCount 1 ; sh:maxCount 1 ] ,
+    [ sh:path pqd:from ; sh:class pqd:Milestone ] , [ sh:path pqd:to ; sh:class pqd:Milestone ] .
+[] a sh:NodeShape ; sh:targetClass pqd:ProtocolName ; sh:property [ sh:path pqd:use ; sh:class pqd:Use ] , [ sh:path schema:url ; sh:minCount 1 ] .
+[] a sh:NodeShape ; sh:targetClass pqd:StrengthAssignment ; sh:property [ sh:path pqd:bits ; sh:datatype xsd:integer ; sh:minCount 1 ] , [ sh:path pqd:locator ; sh:minCount 1 ] , [ sh:path pqd:nameInDocument ; sh:minCount 1 ] .
+[] a sh:NodeShape ; sh:targetClass pqd:Use ; sh:property [ sh:path pqd:usage ; sh:class skos:Concept ; sh:minCount 1 ; sh:maxCount 1 ] , [ sh:path pqd:algorithm ; sh:class skos:Concept ; sh:minCount 1 ; sh:maxCount 1 ] , [ sh:path pqd:parameter ; sh:maxCount 1 ] .
+[] a sh:NodeShape ; sh:targetClass pqd:Condition ; sh:property [ sh:path pqd:document ; sh:class pqd:Document ; sh:minCount 1 ; sh:maxCount 1 ] , [ sh:path pqd:printedPage ; sh:minCount 1 ] , [ sh:path schema:url ; sh:minCount 1 ] , [ sh:path dcterms:description ; sh:minCount 2 ] .
+[] a sh:NodeShape ; sh:targetClass pqd:Listing ; sh:property [ sh:path pqd:document ; sh:class pqd:Document ; sh:minCount 1 ; sh:maxCount 1 ] , [ sh:path pqd:locator ; sh:minCount 1 ; sh:maxCount 1 ] , [ sh:path pqd:action ; sh:class skos:Concept ; sh:minCount 1 ; sh:maxCount 1 ] , [ sh:path schema:url ; sh:minCount 1 ] , [ sh:path dcterms:description ; sh:minCount 2 ] , [ sh:path pqd:protocolName ; sh:class pqd:ProtocolName ] .
+[] a sh:NodeShape ; sh:targetClass pqd:Alias ; sh:property [ sh:path pqd:protocolName ; sh:class pqd:ProtocolName ; sh:minCount 1 ; sh:maxCount 1 ] , [ sh:path pqd:usedBy ; sh:minCount 1 ] , [ sh:path pqd:evidence ; sh:minCount 2 ] , [ sh:path schema:url ; sh:minCount 1 ] .
