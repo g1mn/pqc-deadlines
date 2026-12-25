@@ -996,7 +996,7 @@
    },
    "dcterms:modified": {
     "@type": "xsd:date",
-    "@value": "2026-12-25"
+    "@value": "2026-12-26"
    },
    "dcterms:rights": [
     {
@@ -1018,7 +1018,7 @@
      "@value": "暗号の期限データ"
     }
    ],
-   "owl:versionInfo": "1.0.0",
+   "owl:versionInfo": "1.0.1",
    "void:dataDump": [
     {
      "@id": "https://w3id.org/pqc-deadlines/pqc-deadlines.csv"
@@ -22112,6 +22112,538 @@
    },
    "pqd:usage": {
     "@id": "https://w3id.org/pqc-deadlines/concept/usage/signature"
+   }
+  },
+  {
+   "@id": "pqd:",
+   "@type": "owl:Ontology",
+   "rdfs:label": {
+    "@language": "en",
+    "@value": "PQC deadline vocabulary"
+   }
+  },
+  {
+   "@id": "pqd:Alias",
+   "@type": "owl:Class",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "Another spelling of a registered name, such as OpenSSL's. pqd:evidence says what ties the two together: a shared code number, an object identifier or a table in an RFC. Similar spelling alone is never enough."
+   },
+   "rdfs:label": [
+    {
+     "@language": "en",
+     "@value": "Name in other software"
+    },
+    {
+     "@language": "ja",
+     "@value": "ほかのソフトウェアでの名前"
+    }
+   ]
+  },
+  {
+   "@id": "pqd:Change",
+   "@type": "owl:Class",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "One decision that altered a deadline between two editions, or in a later document that says it amends or replaces the earlier one. One change may touch many milestones and still counts once. Two agencies disagreeing is not a change."
+   },
+   "rdfs:label": [
+    {
+     "@language": "en",
+     "@value": "Change between editions"
+    },
+    {
+     "@language": "ja",
+     "@value": "版の間の変更"
+    }
+   ]
+  },
+  {
+   "@id": "pqd:Condition",
+   "@type": "owl:Class",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "A limit that the document attaches to an allowed mechanism."
+   }
+  },
+  {
+   "@id": "pqd:Document",
+   "@type": "owl:Class",
+   "rdfs:label": [
+    {
+     "@language": "en",
+     "@value": "Document edition"
+    },
+    {
+     "@language": "ja",
+     "@value": "文書(版)"
+    }
+   ],
+   "rdfs:subClassOf": [
+    {
+     "@id": "dcterms:BibliographicResource"
+    },
+    {
+     "@id": "prov:Entity"
+    }
+   ]
+  },
+  {
+   "@id": "pqd:Listing",
+   "@type": "owl:Class",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "The document recommends, allows or deprecates something. It names a registered name, a hash, an algorithm, or any combination that contains an algorithm."
+   },
+   "rdfs:label": [
+    {
+     "@language": "en",
+     "@value": "Statement without a deadline"
+    },
+    {
+     "@language": "ja",
+     "@value": "期限のない記載"
+    }
+   ]
+  },
+  {
+   "@id": "pqd:Milestone",
+   "@type": "owl:Class",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "One dated statement about moving away from quantum-vulnerable cryptography, as one edition of one official document gives it."
+   },
+   "rdfs:label": [
+    {
+     "@language": "en",
+     "@value": "Milestone"
+    },
+    {
+     "@language": "ja",
+     "@value": "期限"
+    }
+   ]
+  },
+  {
+   "@id": "pqd:ProtocolName",
+   "@type": "owl:Class",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "A name people meet in settings and logs, as registered by IANA."
+   },
+   "rdfs:label": [
+    {
+     "@language": "en",
+     "@value": "Name in a protocol registry"
+    },
+    {
+     "@language": "ja",
+     "@value": "プロトコル登録名"
+    }
+   ]
+  },
+  {
+   "@id": "pqd:Replacement",
+   "@type": "owl:Class",
+   "rdfs:label": [
+    {
+     "@language": "en",
+     "@value": "Replacement a document names"
+    },
+    {
+     "@language": "ja",
+     "@value": "文書が示す移行先"
+    }
+   ]
+  },
+  {
+   "@id": "pqd:StrengthAssignment",
+   "@type": "owl:Class",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "Joins an algorithm to milestones the same document states by strength only."
+   },
+   "rdfs:label": [
+    {
+     "@language": "en",
+     "@value": "Strength a document gives an algorithm"
+    },
+    {
+     "@language": "ja",
+     "@value": "文書が定めるセキュリティ強度"
+    }
+   ]
+  },
+  {
+   "@id": "pqd:Use",
+   "@type": "owl:Class",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "A usage, an algorithm and, when the name fixes it, a curve or key size. One name can have several."
+   },
+   "rdfs:label": [
+    {
+     "@language": "en",
+     "@value": "What a name uses"
+    },
+    {
+     "@language": "ja",
+     "@value": "名前が使う方式"
+    }
+   ]
+  },
+  {
+   "@id": "pqd:action",
+   "@type": "owl:ObjectProperty",
+   "rdfs:range": {
+    "@id": "skos:Concept"
+   }
+  },
+  {
+   "@id": "pqd:algorithm",
+   "@type": "owl:ObjectProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "Absent when the document speaks of all quantum-vulnerable public-key cryptography."
+   },
+   "rdfs:range": {
+    "@id": "skos:Concept"
+   }
+  },
+  {
+   "@id": "pqd:audience",
+   "@type": "owl:ObjectProperty",
+   "rdfs:range": {
+    "@id": "skos:Concept"
+   }
+  },
+  {
+   "@id": "pqd:bits",
+   "@type": "owl:DatatypeProperty"
+  },
+  {
+   "@id": "pqd:boundary",
+   "@type": "owl:ObjectProperty",
+   "rdfs:range": {
+    "@id": "skos:Concept"
+   }
+  },
+  {
+   "@id": "pqd:caveat",
+   "@type": "owl:DatatypeProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "A limit the document itself states, needed to read its dates correctly."
+   }
+  },
+  {
+   "@id": "pqd:checkedOn",
+   "@type": "owl:DatatypeProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "Day we last opened the original."
+   }
+  },
+  {
+   "@id": "pqd:cipher",
+   "@type": "owl:DatatypeProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "Symmetric cipher inside a registered name. The deadlines in this dataset do not cover it."
+   }
+  },
+  {
+   "@id": "pqd:combines",
+   "@type": "owl:ObjectProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "The statement is about combinations of a classical method with this post-quantum algorithm."
+   }
+  },
+  {
+   "@id": "pqd:condition",
+   "@type": "owl:ObjectProperty",
+   "rdfs:range": {
+    "@id": "pqd:Condition"
+   }
+  },
+  {
+   "@id": "pqd:dateAsStated",
+   "@type": "owl:DatatypeProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "The date expression only, not the sentence."
+   }
+  },
+  {
+   "@id": "pqd:derivedFrom",
+   "@type": "owl:DatatypeProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "Present when pqd:when is our calculation from a relative expression, such as 90 days after an order dated 2026-06-22."
+   }
+  },
+  {
+   "@id": "pqd:document",
+   "@type": "owl:ObjectProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "The document edition that a deadline, a listing, a condition, a strength or a replacement is taken from."
+   },
+   "rdfs:range": {
+    "@id": "pqd:Document"
+   },
+   "rdfs:subPropertyOf": {
+    "@id": "dcterms:source"
+   }
+  },
+  {
+   "@id": "pqd:documentStatus",
+   "@type": "owl:DatatypeProperty"
+  },
+  {
+   "@id": "pqd:evidence",
+   "@type": "owl:DatatypeProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "Where in both documents a change can be seen, or what ties another name to a registered one."
+   }
+  },
+  {
+   "@id": "pqd:force",
+   "@type": "owl:ObjectProperty",
+   "rdfs:range": {
+    "@id": "skos:Concept"
+   }
+  },
+  {
+   "@id": "pqd:from",
+   "@type": "owl:ObjectProperty",
+   "rdfs:domain": {
+    "@id": "pqd:Change"
+   },
+   "rdfs:range": {
+    "@id": "pqd:Milestone"
+   }
+  },
+  {
+   "@id": "pqd:fromDocument",
+   "@type": "owl:ObjectProperty",
+   "rdfs:domain": {
+    "@id": "pqd:Change"
+   },
+   "rdfs:range": {
+    "@id": "pqd:Document"
+   }
+  },
+  {
+   "@id": "pqd:hash",
+   "@type": "owl:DatatypeProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "Hash function inside a registered name. The deadlines in this dataset do not cover it."
+   }
+  },
+  {
+   "@id": "pqd:jurisdiction",
+   "@type": "owl:DatatypeProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "ISO 3166-1 alpha-2, or EU."
+   }
+  },
+  {
+   "@id": "pqd:keyBits",
+   "@type": "owl:DatatypeProperty"
+  },
+  {
+   "@id": "pqd:kind",
+   "@type": "owl:ObjectProperty",
+   "rdfs:domain": {
+    "@id": "pqd:Change"
+   },
+   "rdfs:range": {
+    "@id": "skos:Concept"
+   }
+  },
+  {
+   "@id": "pqd:locator",
+   "@type": "owl:DatatypeProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "Section, table or page in that edition."
+   }
+  },
+  {
+   "@id": "pqd:maxKeyBits",
+   "@type": "owl:DatatypeProperty"
+  },
+  {
+   "@id": "pqd:maxStrength",
+   "@type": "owl:DatatypeProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "Highest security strength in bits the statement covers. Absent means no upper limit."
+   }
+  },
+  {
+   "@id": "pqd:minKeyBits",
+   "@type": "owl:DatatypeProperty"
+  },
+  {
+   "@id": "pqd:minStrength",
+   "@type": "owl:DatatypeProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "Lowest security strength in bits the statement covers."
+   }
+  },
+  {
+   "@id": "pqd:nameInDocument",
+   "@type": "owl:DatatypeProperty"
+  },
+  {
+   "@id": "pqd:oid",
+   "@type": "owl:DatatypeProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "Object identifier used in X.509 certificates (RFC 8017, 5480, 5758, 8410, NIST CSOR)."
+   }
+  },
+  {
+   "@id": "pqd:otherAlgorithm",
+   "@type": "owl:DatatypeProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "Part of a combined name we do not map yet."
+   }
+  },
+  {
+   "@id": "pqd:page",
+   "@type": "owl:DatatypeProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "Printed page number."
+   }
+  },
+  {
+   "@id": "pqd:parameter",
+   "@type": "owl:ObjectProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "Curve or key size."
+   }
+  },
+  {
+   "@id": "pqd:printedPage",
+   "@type": "owl:DatatypeProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "Printed page number where the document states the condition."
+   },
+   "rdfs:domain": {
+    "@id": "pqd:Condition"
+   }
+  },
+  {
+   "@id": "pqd:protocolName",
+   "@type": "owl:ObjectProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "The document lists this registered name itself, so no inference is needed."
+   }
+  },
+  {
+   "@id": "pqd:reference",
+   "@type": "owl:DatatypeProperty"
+  },
+  {
+   "@id": "pqd:registeredValue",
+   "@type": "owl:DatatypeProperty"
+  },
+  {
+   "@id": "pqd:registry",
+   "@type": "owl:DatatypeProperty"
+  },
+  {
+   "@id": "pqd:registryRecommended",
+   "@type": "owl:DatatypeProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "The registry's own Recommended / OK to Implement column, copied as it is."
+   }
+  },
+  {
+   "@id": "pqd:sha256",
+   "@type": "owl:DatatypeProperty"
+  },
+  {
+   "@id": "pqd:standard",
+   "@type": "owl:ObjectProperty"
+  },
+  {
+   "@id": "pqd:to",
+   "@type": "owl:ObjectProperty",
+   "rdfs:domain": {
+    "@id": "pqd:Change"
+   },
+   "rdfs:range": {
+    "@id": "pqd:Milestone"
+   }
+  },
+  {
+   "@id": "pqd:toDocument",
+   "@type": "owl:ObjectProperty",
+   "rdfs:domain": {
+    "@id": "pqd:Change"
+   },
+   "rdfs:range": {
+    "@id": "pqd:Document"
+   }
+  },
+  {
+   "@id": "pqd:usage",
+   "@type": "owl:ObjectProperty",
+   "rdfs:range": {
+    "@id": "skos:Concept"
+   }
+  },
+  {
+   "@id": "pqd:use",
+   "@type": "owl:ObjectProperty"
+  },
+  {
+   "@id": "pqd:usedBy",
+   "@type": "owl:DatatypeProperty",
+   "rdfs:domain": {
+    "@id": "pqd:Alias"
+   }
+  },
+  {
+   "@id": "pqd:when",
+   "@type": "owl:DatatypeProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "The date, as xsd:gYear, xsd:gYearMonth or xsd:date. The datatype is the precision the document gives; we never add a day it does not state."
+   }
+  },
+  {
+   "@id": "pqd:whenStart",
+   "@type": "owl:DatatypeProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "First year or day when the document gives a range; pqd:when is then the end."
+   }
+  },
+  {
+   "@id": "pqd:year",
+   "@type": "owl:DatatypeProperty",
+   "rdfs:comment": {
+    "@language": "en",
+    "@value": "Year of pqd:when, for sorting across precisions."
+   },
+   "rdfs:range": {
+    "@id": "xsd:gYear"
    }
   }
  ]
