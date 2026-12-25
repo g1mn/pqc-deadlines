@@ -14,7 +14,7 @@ pqd:Milestone a owl:Class ; rdfs:label "Milestone"@en, "期限"@ja ;
   rdfs:comment "One dated statement about moving away from quantum-vulnerable cryptography, as one edition of one official document gives it."@en .
 pqd:Document a owl:Class ; rdfs:subClassOf dcterms:BibliographicResource, prov:Entity ; rdfs:label "Document edition"@en, "文書(版)"@ja .
 
-pqd:document a owl:ObjectProperty ; rdfs:subPropertyOf dcterms:source ; rdfs:domain pqd:Milestone ; rdfs:range pqd:Document .
+pqd:document a owl:ObjectProperty ; rdfs:subPropertyOf dcterms:source ; rdfs:range pqd:Document ; rdfs:comment "The document edition that a deadline, a listing, a condition, a strength or a replacement is taken from."@en .
 pqd:locator a owl:DatatypeProperty ; rdfs:comment "Section, table or page in that edition."@en .
 pqd:action a owl:ObjectProperty ; rdfs:range skos:Concept .
 pqd:usage a owl:ObjectProperty ; rdfs:range skos:Concept .
@@ -58,6 +58,7 @@ pqd:protocolName a owl:ObjectProperty ; rdfs:comment "The document lists this re
 pqd:keyBits a owl:DatatypeProperty . pqd:minKeyBits a owl:DatatypeProperty . pqd:maxKeyBits a owl:DatatypeProperty .
 pqd:oid a owl:DatatypeProperty ; rdfs:comment "Object identifier used in X.509 certificates (RFC 8017, 5480, 5758, 8410, NIST CSOR)."@en .
 pqd:Condition a owl:Class ; rdfs:comment "A limit that the document attaches to an allowed mechanism."@en . pqd:condition a owl:ObjectProperty ; rdfs:range pqd:Condition .
+pqd:printedPage a owl:DatatypeProperty ; rdfs:domain pqd:Condition ; rdfs:comment "Printed page number where the document states the condition."@en .
 pqd:Listing a owl:Class ; rdfs:label "Statement without a deadline"@en, "期限のない記載"@ja ; rdfs:comment "The document recommends, allows or deprecates something. It names a registered name, a hash, an algorithm, or any combination that contains an algorithm."@en .
 pqd:combines a owl:ObjectProperty ; rdfs:comment "The statement is about combinations of a classical method with this post-quantum algorithm."@en .
 pqd:hash a owl:DatatypeProperty ; rdfs:comment "Hash function inside a registered name. The deadlines in this dataset do not cover it."@en .

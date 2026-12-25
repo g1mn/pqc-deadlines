@@ -98,6 +98,8 @@ def graph():
             *[(P.protocolName, N[slug(n)]) for n in x.get("names", [])], *[(P.condition, K[c]) for c in x["conditions"]])
     for s in ("algorithm", "parameter"):
         for k, v in oids[s].items(): put(C[f"{s}/{k}"], *[(P.oid, Literal(o)) for o in v])
+    g.parse(data=vocab("pqd.ttl"), format="turtle")  # w3id.org は ns# もこのファイルへ転送するので、語彙の定義も一緒に入れる
+    undefined = {x for t in g for x in t if x.startswith(P) and (x, RDF.type, None) not in g}; assert not undefined, f"定義のない語彙 {undefined}"
     return g
 
 COLS = "uri jurisdiction agency document edition status locator action usage algorithms min_strength max_strength audience force boundary when when_start derived_from date_as_stated changed_in source_url".split()

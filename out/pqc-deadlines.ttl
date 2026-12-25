@@ -7,6 +7,7 @@
 @prefix org: <http://www.w3.org/ns/org#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix pqd: <https://w3id.org/pqc-deadlines/ns#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix schema: <https://schema.org/> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
@@ -19,7 +20,7 @@
     dcterms:description "We will maintain it for one year after the contest entry and check the source documents automatically every week."@en,
         "応募後1年間は管理を続け、原文を毎週自動で点検します。"@ja ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    dcterms:modified "2026-12-25"^^xsd:date ;
+    dcterms:modified "2026-12-26"^^xsd:date ;
     dcterms:rights "You may use this data under CC BY 4.0. Please credit “Crypto deadline data”. This covers only the data we made. Rights in the source documents we cite stay with each agency."@en,
         "このデータは CC BY 4.0 で使えます。出典に「暗号の期限データ」と書いてください。この条件は私たちが作ったデータだけに当てはまります。引用した原文の文書の権利は、各機関にあります。"@ja ;
     dcterms:title "Crypto deadline data"@en,
@@ -30,7 +31,7 @@
     void:exampleResource <https://w3id.org/pqc-deadlines/name/tls-groups/X25519MLKEM768>,
         <https://w3id.org/pqc-deadlines/name/tls-groups/x25519> ;
     void:vocabulary pqd: ;
-    owl:versionInfo "1.0.0" .
+    owl:versionInfo "1.0.1" .
 
 change:eccg-dhe-rsa-end a pqd:Change ;
     dcterms:description "For suites with DHE or RSA key exchange, 'at least until 2031' became a fixed end on 2031-12-31."@en,
@@ -5819,6 +5820,148 @@ change:sogis-rsa-2025 a pqd:Change ;
     pqd:registryRecommended "N" ;
     pqd:use <https://w3id.org/pqc-deadlines/use/key-establishment/ecdh/b-571> .
 
+pqd:action a owl:ObjectProperty ;
+    rdfs:range skos:Concept .
+
+pqd:algorithm a owl:ObjectProperty ;
+    rdfs:comment "Absent when the document speaks of all quantum-vulnerable public-key cryptography."@en ;
+    rdfs:range skos:Concept .
+
+pqd:audience a owl:ObjectProperty ;
+    rdfs:range skos:Concept .
+
+pqd:bits a owl:DatatypeProperty .
+
+pqd:boundary a owl:ObjectProperty ;
+    rdfs:range skos:Concept .
+
+pqd:caveat a owl:DatatypeProperty ;
+    rdfs:comment "A limit the document itself states, needed to read its dates correctly."@en .
+
+pqd:checkedOn a owl:DatatypeProperty ;
+    rdfs:comment "Day we last opened the original."@en .
+
+pqd:cipher a owl:DatatypeProperty ;
+    rdfs:comment "Symmetric cipher inside a registered name. The deadlines in this dataset do not cover it."@en .
+
+pqd:combines a owl:ObjectProperty ;
+    rdfs:comment "The statement is about combinations of a classical method with this post-quantum algorithm."@en .
+
+pqd:condition a owl:ObjectProperty ;
+    rdfs:range pqd:Condition .
+
+pqd:dateAsStated a owl:DatatypeProperty ;
+    rdfs:comment "The date expression only, not the sentence."@en .
+
+pqd:derivedFrom a owl:DatatypeProperty ;
+    rdfs:comment "Present when pqd:when is our calculation from a relative expression, such as 90 days after an order dated 2026-06-22."@en .
+
+pqd:document a owl:ObjectProperty ;
+    rdfs:comment "The document edition that a deadline, a listing, a condition, a strength or a replacement is taken from."@en ;
+    rdfs:range pqd:Document ;
+    rdfs:subPropertyOf dcterms:source .
+
+pqd:documentStatus a owl:DatatypeProperty .
+
+pqd:evidence a owl:DatatypeProperty ;
+    rdfs:comment "Where in both documents a change can be seen, or what ties another name to a registered one."@en .
+
+pqd:force a owl:ObjectProperty ;
+    rdfs:range skos:Concept .
+
+pqd:from a owl:ObjectProperty ;
+    rdfs:domain pqd:Change ;
+    rdfs:range pqd:Milestone .
+
+pqd:fromDocument a owl:ObjectProperty ;
+    rdfs:domain pqd:Change ;
+    rdfs:range pqd:Document .
+
+pqd:hash a owl:DatatypeProperty ;
+    rdfs:comment "Hash function inside a registered name. The deadlines in this dataset do not cover it."@en .
+
+pqd:jurisdiction a owl:DatatypeProperty ;
+    rdfs:comment "ISO 3166-1 alpha-2, or EU."@en .
+
+pqd:keyBits a owl:DatatypeProperty .
+
+pqd:kind a owl:ObjectProperty ;
+    rdfs:domain pqd:Change ;
+    rdfs:range skos:Concept .
+
+pqd:locator a owl:DatatypeProperty ;
+    rdfs:comment "Section, table or page in that edition."@en .
+
+pqd:maxKeyBits a owl:DatatypeProperty .
+
+pqd:maxStrength a owl:DatatypeProperty ;
+    rdfs:comment "Highest security strength in bits the statement covers. Absent means no upper limit."@en .
+
+pqd:minKeyBits a owl:DatatypeProperty .
+
+pqd:minStrength a owl:DatatypeProperty ;
+    rdfs:comment "Lowest security strength in bits the statement covers."@en .
+
+pqd:nameInDocument a owl:DatatypeProperty .
+
+pqd:oid a owl:DatatypeProperty ;
+    rdfs:comment "Object identifier used in X.509 certificates (RFC 8017, 5480, 5758, 8410, NIST CSOR)."@en .
+
+pqd:otherAlgorithm a owl:DatatypeProperty ;
+    rdfs:comment "Part of a combined name we do not map yet."@en .
+
+pqd:page a owl:DatatypeProperty ;
+    rdfs:comment "Printed page number."@en .
+
+pqd:parameter a owl:ObjectProperty ;
+    rdfs:comment "Curve or key size."@en .
+
+pqd:printedPage a owl:DatatypeProperty ;
+    rdfs:comment "Printed page number where the document states the condition."@en ;
+    rdfs:domain pqd:Condition .
+
+pqd:protocolName a owl:ObjectProperty ;
+    rdfs:comment "The document lists this registered name itself, so no inference is needed."@en .
+
+pqd:reference a owl:DatatypeProperty .
+
+pqd:registeredValue a owl:DatatypeProperty .
+
+pqd:registry a owl:DatatypeProperty .
+
+pqd:registryRecommended a owl:DatatypeProperty ;
+    rdfs:comment "The registry's own Recommended / OK to Implement column, copied as it is."@en .
+
+pqd:sha256 a owl:DatatypeProperty .
+
+pqd:standard a owl:ObjectProperty .
+
+pqd:to a owl:ObjectProperty ;
+    rdfs:domain pqd:Change ;
+    rdfs:range pqd:Milestone .
+
+pqd:toDocument a owl:ObjectProperty ;
+    rdfs:domain pqd:Change ;
+    rdfs:range pqd:Document .
+
+pqd:usage a owl:ObjectProperty ;
+    rdfs:range skos:Concept .
+
+pqd:use a owl:ObjectProperty .
+
+pqd:usedBy a owl:DatatypeProperty ;
+    rdfs:domain pqd:Alias .
+
+pqd:when a owl:DatatypeProperty ;
+    rdfs:comment "The date, as xsd:gYear, xsd:gYearMonth or xsd:date. The datatype is the precision the document gives; we never add a day it does not state."@en .
+
+pqd:whenStart a owl:DatatypeProperty ;
+    rdfs:comment "First year or day when the document gives a range; pqd:when is then the end."@en .
+
+pqd:year a owl:DatatypeProperty ;
+    rdfs:comment "Year of pqd:when, for sorting across precisions."@en ;
+    rdfs:range xsd:gYear .
+
 <https://w3id.org/pqc-deadlines/openssl/ADH-AES128-GCM-SHA256> a pqd:Alias ;
     rdfs:label "ADH-AES128-GCM-SHA256" ;
     schema:url <https://docs.openssl.org/4.1/man1/openssl-ciphers/> ;
@@ -9720,6 +9863,9 @@ doc:jp-digital-plan-2026 a pqd:Document ;
     pqd:registryRecommended "Y" ;
     pqd:use <https://w3id.org/pqc-deadlines/use/key-establishment/ecdh/curve448> .
 
+pqd: a owl:Ontology ;
+    rdfs:label "PQC deadline vocabulary"@en .
+
 <https://w3id.org/pqc-deadlines/use/key-establishment/ecdh/b-233> a pqd:Use ;
     pqd:algorithm <https://w3id.org/pqc-deadlines/concept/algorithm/ecdh> ;
     pqd:parameter <https://w3id.org/pqc-deadlines/concept/parameter/b-233> ;
@@ -10422,6 +10568,10 @@ doc:sogis-acm-1.2 a pqd:Document ;
     pqd:registryRecommended "D" ;
     pqd:use <https://w3id.org/pqc-deadlines/use/key-establishment/rsa> .
 
+pqd:Replacement a owl:Class ;
+    rdfs:label "Replacement a document names"@en,
+        "文書が示す移行先"@ja .
+
 <https://w3id.org/pqc-deadlines/use/key-establishment/dh/ff-3072> a pqd:Use ;
     pqd:algorithm <https://w3id.org/pqc-deadlines/concept/algorithm/dh> ;
     pqd:parameter <https://w3id.org/pqc-deadlines/concept/parameter/ff-3072> ;
@@ -10645,6 +10795,16 @@ c:algorithm a skos:ConceptScheme .
 
 c:audience a skos:ConceptScheme .
 
+pqd:Change a owl:Class ;
+    rdfs:label "Change between editions"@en,
+        "版の間の変更"@ja ;
+    rdfs:comment "One decision that altered a deadline between two editions, or in a later document that says it amends or replaces the earlier one. One change may touch many milestones and still counts once. Two agencies disagreeing is not a change."@en .
+
+pqd:Listing a owl:Class ;
+    rdfs:label "Statement without a deadline"@en,
+        "期限のない記載"@ja ;
+    rdfs:comment "The document recommends, allows or deprecates something. It names a registered name, a hash, an algorithm, or any combination that contains an algorithm."@en .
+
 <https://w3id.org/pqc-deadlines/use/signature/ml-dsa> a pqd:Use ;
     pqd:algorithm <https://w3id.org/pqc-deadlines/concept/algorithm/ml-dsa> ;
     pqd:usage <https://w3id.org/pqc-deadlines/concept/usage/signature> .
@@ -10703,6 +10863,12 @@ c:action a skos:ConceptScheme .
     skos:prefLabel "All public-key uses"@en,
         "公開鍵暗号全般"@ja .
 
+pqd:Document a owl:Class ;
+    rdfs:label "Document edition"@en,
+        "文書(版)"@ja ;
+    rdfs:subClassOf dcterms:BibliographicResource,
+        prov:Entity .
+
 <https://w3id.org/pqc-deadlines/use/key-establishment/ml-kem> a pqd:Use ;
     pqd:algorithm <https://w3id.org/pqc-deadlines/concept/algorithm/ml-kem> ;
     pqd:usage <https://w3id.org/pqc-deadlines/concept/usage/key-establishment> .
@@ -10720,6 +10886,9 @@ doc:nist-ir8547-ipd a pqd:Document ;
     pqd:documentStatus "superseded" ;
     pqd:jurisdiction "US" ;
     pqd:sha256 "bed27fff9520b6e02e0919d43bbe0942eb567644dd933100fda0b07f6a18a2dc" .
+
+pqd:Condition a owl:Class ;
+    rdfs:comment "A limit that the document attaches to an allowed mechanism."@en .
 
 <https://w3id.org/pqc-deadlines/concept/action/disallow> a skos:Concept ;
     skos:inScheme c:action ;
@@ -10742,6 +10911,11 @@ doc:nist-ir8547 a pqd:Document ;
     pqd:documentStatus "final" ;
     pqd:jurisdiction "US" ;
     pqd:sha256 "3049cdfdd7c20417cf588a3d55ace6e8813982d1499502b7ef69e9593b2dc280" .
+
+pqd:StrengthAssignment a owl:Class ;
+    rdfs:label "Strength a document gives an algorithm"@en,
+        "文書が定めるセキュリティ強度"@ja ;
+    rdfs:comment "Joins an algorithm to milestones the same document states by strength only."@en .
 
 <https://w3id.org/pqc-deadlines/concept/algorithm/rsa> a skos:Concept ;
     skos:broadMatch <http://id.ndl.go.jp/auth/ndlsh/00966793> ;
@@ -10838,6 +11012,16 @@ doc:cryptrec-ls-0003-2022r1 a pqd:Document ;
     pqd:algorithm <https://w3id.org/pqc-deadlines/concept/algorithm/rsa> ;
     pqd:usage <https://w3id.org/pqc-deadlines/concept/usage/key-establishment> .
 
+pqd:Milestone a owl:Class ;
+    rdfs:label "Milestone"@en,
+        "期限"@ja ;
+    rdfs:comment "One dated statement about moving away from quantum-vulnerable cryptography, as one edition of one official document gives it."@en .
+
+pqd:Use a owl:Class ;
+    rdfs:label "What a name uses"@en,
+        "名前が使う方式"@ja ;
+    rdfs:comment "A usage, an algorithm and, when the name fixes it, a curve or key size. One name can have several."@en .
+
 <https://w3id.org/pqc-deadlines/use/signature/rsa> a pqd:Use ;
     pqd:algorithm <https://w3id.org/pqc-deadlines/concept/algorithm/rsa> ;
     pqd:usage <https://w3id.org/pqc-deadlines/concept/usage/signature> .
@@ -10854,4 +11038,14 @@ doc:cryptrec-ls-0003-2022r1 a pqd:Document ;
 <https://w3id.org/pqc-deadlines/use/key-establishment/dh> a pqd:Use ;
     pqd:algorithm <https://w3id.org/pqc-deadlines/concept/algorithm/dh> ;
     pqd:usage <https://w3id.org/pqc-deadlines/concept/usage/key-establishment> .
+
+pqd:Alias a owl:Class ;
+    rdfs:label "Name in other software"@en,
+        "ほかのソフトウェアでの名前"@ja ;
+    rdfs:comment "Another spelling of a registered name, such as OpenSSL's. pqd:evidence says what ties the two together: a shared code number, an object identifier or a table in an RFC. Similar spelling alone is never enough."@en .
+
+pqd:ProtocolName a owl:Class ;
+    rdfs:label "Name in a protocol registry"@en,
+        "プロトコル登録名"@ja ;
+    rdfs:comment "A name people meet in settings and logs, as registered by IANA."@en .
 

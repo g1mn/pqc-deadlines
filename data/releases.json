@@ -1,5 +1,11 @@
 [
  {
+  "version": "1.0.1",
+  "date": "2026-12-26",
+  "en": "The Turtle and JSON-LD files now also carry the definitions of the vocabulary (ns#). No deadline, document or name changed.",
+  "ja": "Turtle と JSON-LD に、語彙(ns#)の定義も入れた。期限、文書、名前は変えていない。"
+ },
+ {
   "version": "1.0.0",
   "date": "2026-12-25",
   "en": "First public version: 60 deadlines from 13 official documents of Japan, the US, the EU, the UK and South Korea, joined to 646 IANA names and 167 OpenSSL names.",
