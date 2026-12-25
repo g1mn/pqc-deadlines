@@ -1,0 +1,116 @@
+{
+ "@context": "http://www.w3.org/ns/csvw",
+ "url": "pqc-deadlines.csv",
+ "dc:license": {
+  "@id": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "dc:rights": [
+  {
+   "@value": "このデータは CC BY 4.0 で使えます。出典に「暗号の期限データ」と書いてください。この条件は私たちが作ったデータだけに当てはまります。引用した原文の文書の権利は、各機関にあります。",
+   "@language": "ja"
+  },
+  {
+   "@value": "You may use this data under CC BY 4.0. Please credit “Crypto deadline data”. This covers only the data we made. Rights in the source documents we cite stay with each agency.",
+   "@language": "en"
+  }
+ ],
+ "dc:description": [
+  {
+   "@value": "応募後1年間は管理を続け、原文を毎週自動で点検します。",
+   "@language": "ja"
+  },
+  {
+   "@value": "We will maintain it for one year after the contest entry and check the source documents automatically every week.",
+   "@language": "en"
+  }
+ ],
+ "tableSchema": {
+  "columns": [
+   {
+    "name": "uri",
+    "titles": "uri"
+   },
+   {
+    "name": "jurisdiction",
+    "titles": "jurisdiction"
+   },
+   {
+    "name": "agency",
+    "titles": "agency"
+   },
+   {
+    "name": "document",
+    "titles": "document"
+   },
+   {
+    "name": "edition",
+    "titles": "edition"
+   },
+   {
+    "name": "status",
+    "titles": "status"
+   },
+   {
+    "name": "locator",
+    "titles": "locator"
+   },
+   {
+    "name": "action",
+    "titles": "action"
+   },
+   {
+    "name": "usage",
+    "titles": "usage"
+   },
+   {
+    "name": "algorithms",
+    "titles": "algorithms"
+   },
+   {
+    "name": "min_strength",
+    "titles": "min_strength"
+   },
+   {
+    "name": "max_strength",
+    "titles": "max_strength"
+   },
+   {
+    "name": "audience",
+    "titles": "audience"
+   },
+   {
+    "name": "force",
+    "titles": "force"
+   },
+   {
+    "name": "boundary",
+    "titles": "boundary"
+   },
+   {
+    "name": "when",
+    "titles": "when"
+   },
+   {
+    "name": "when_start",
+    "titles": "when_start"
+   },
+   {
+    "name": "derived_from",
+    "titles": "derived_from"
+   },
+   {
+    "name": "date_as_stated",
+    "titles": "date_as_stated"
+   },
+   {
+    "name": "changed_in",
+    "titles": "changed_in"
+   },
+   {
+    "name": "source_url",
+    "titles": "source_url"
+   }
+  ],
+  "primaryKey": "uri"
+ }
+}
